@@ -927,6 +927,24 @@ tables:
     - — (VLM-as-policy, 18 tasks)
     - 18 manipulation tasks, fixed interaction budget; five-axis metrics for VLM physical recursive self-improvement.
     arxiv: '2610.26848'
+  - cells:
+    - 🆕 **RoboClock**
+    - '2026'
+    - Sim
+    - 'Time-aware manipulation: 60 tasks across five application domains, with a latency-aligned protocol that keeps environment time running'
+    arxiv: '2611.32233'
+  - cells:
+    - 🆕 **AWAIT**
+    - '2026'
+    - Sim
+    - 'Time-sensitive manipulation for VLM agents: task completion within action windows, counting decision and execution time'
+    arxiv: '2611.29558'
+  - cells:
+    - 🆕 **SWEEP-Bench**
+    - '2026'
+    - Sim
+    - 80 conveyor-belt tasks in 16 skill categories, each run at 13 belt speeds (0.10-0.40 m/s) and against a static counterpart
+    arxiv: '2611.30637'
 - id: t02
   columns:
   - Benchmark
@@ -1745,6 +1763,43 @@ tables:
     - Sim (LIBERO, LIBERO-Plus)
     - Retrieval baseline hits 91.7% on LIBERO; audits nine VLAs and proposes Local Action Consistency metric.
     arxiv: '2611.13160'
+  - cells:
+    - 🆕 **RoboInF**
+    - '2026'
+    - Sim
+    - 'Instruction fidelity: how reliably a policy changes behaviour when the instruction changes; RoboInF-4K with 4,242 expert demonstrations'
+    arxiv: '2611.30555'
+  - cells:
+    - 🆕 **DTU-Bench**
+    - '2026'
+    - Sim (LIBERO)
+    - 'Instruction changes during execution: 40 task revisions, seven update types, three execution stages, 13 VLA configurations'
+    arxiv: '2611.34538'
+  - cells:
+    - 🆕 **PACE-Bench**
+    - '2026'
+    - Sim
+    - Stage-wise evaluation of VLA execution (approach, contact, grasp, stable hold, goal completion) with failure attribution
+    arxiv: '2611.36256'
+  - cells:
+    - 🆕 **FailPoint-X**
+    - '2026'
+    - Sim (LIBERO-X)
+    - 'Offline VLA post-training from human takeovers: 629 natural failures across 10 LIBERO-X task families'
+    arxiv: '2611.33769'
+  - cells:
+    - 🆕 **CALVIN-MAX**
+    - '2026'
+    - Sim (CALVIN)
+    - 7,828 cases with one mid-execution change to the objects, camera, robot or instruction; ten released policies
+    arxiv: '2611.31868'
+  - cells:
+    - 🆕 **RoboDojo-Mirror**
+    - '2026'
+    - Sim (RoboDojo)
+    - Mirror-free baseline against single-mirror, dual-mirror and mirrored-tabletop conditions; five policies
+    arxiv: '2611.33010'
+    github: iPPLab/robodojo-mirror
 - id: t03
   columns:
   - Benchmark
@@ -2295,6 +2350,18 @@ tables:
     - QA (manipulation video progress)
     - 24 manipulation tasks, 120 episodes; state recall, sequence tracking, recurrence settings for progress reward models.
     arxiv: '2609.36684'
+  - cells:
+    - 🆕 **RoboMite**
+    - '2026'
+    - Sim (MuJoCo, RoboCasa365 assets)
+    - Multi-round manipulation in which later tasks depend on information acquired or produced in earlier ones
+    arxiv: '2611.37041'
+  - cells:
+    - 🆕 **RoboLiveMem**
+    - '2026'
+    - Sim (BEHAVIOR-1K, ManiSkill)
+    - '29 task families in three tiers, each run twice: with the world paused while the model thinks, and with it running'
+    arxiv: '2611.30047'
 - id: t04
   columns:
   - Benchmark
@@ -2969,6 +3036,12 @@ tables:
     - Sim (Shadow Hands)
     - 912+ piano settings with 1-5 Shadow Hands and 36 baselines for standard, robust, safe, and multi-agent RL.
     arxiv: '2611.00243'
+  - cells:
+    - 🆕 **Bi-TRACE**
+    - '2026'
+    - —
+    - Diagnostic benchmark for bimanual occluded grasping along four dimensions
+    arxiv: '2611.37091'
 - id: t05
   columns:
   - Benchmark
@@ -3206,6 +3279,12 @@ tables:
     - Sim (deformable household)
     - Household deformable-object simulator (garments, food) supporting multiple low-cost robots for end-to-end task evaluation.
     arxiv: '2604.22363'
+  - cells:
+    - 🆕 **FabricBench**
+    - '2026'
+    - Sim
+    - 'Bimanual fabric manipulation: six tasks over garments, silk and bags, 10,000 simulation-ready assets'
+    arxiv: '2611.31577'
 - id: t06
   columns:
   - Benchmark
@@ -3571,6 +3650,12 @@ tables:
     - Real (multi-sensory interaction)
     - Evaluates single-attribute, long-horizon multi-attribute and intent-driven active perception with vision, audio, tactile, force on ~2,000 objects.
     arxiv: '2610.06955'
+  - cells:
+    - 🆕 **ViTacLab (ViTacBench)**
+    - '2026'
+    - Sim
+    - Visuo-tactile simulator, benchmark and policy, checked against indentation and real-sensor sliding tests
+    arxiv: '2611.32476'
 - id: t07
   columns:
   - Benchmark
@@ -4609,6 +4694,24 @@ tables:
     - World model (15 datasets, nav/robotics/gaming/driving)
     - 15 datasets, 142,987 episodes, 428,961 instructions under shared action interface for language-conditioned planning.
     arxiv: '2611.10392'
+  - cells:
+    - 🆕 **WorldPhy**
+    - '2026'
+    - World model
+    - 'Fine-grained physical plausibility of robot world models: 300 tasks, each an initial frame plus an instruction'
+    arxiv: '2611.34130'
+  - cells:
+    - 🆕 **RoboProbe**
+    - '2026'
+    - World model
+    - Five law-specific metrics for the physical plausibility of videos generated by robot world models
+    arxiv: '2611.32152'
+  - cells:
+    - 🆕 **RoboUniverse-10K**
+    - '2026'
+    - Sim (Real2Sim)
+    - 10,807 resettable physics environments built from real videos; 500 held-out expert-verified tasks form a zero-shot benchmark
+    arxiv: '2611.31002'
 - id: t09
   columns:
   - Benchmark
@@ -7412,6 +7515,12 @@ tables:
     - Sim + Real (data)
     - Underwater closed-loop benchmark of seven policies incl. VLAs; none completes more than 20% of episodes.
     arxiv: '2610.25534'
+  - cells:
+    - 🆕 **LandMarkVLN**
+    - '2026'
+    - Audit (VLN)
+    - 7,228-sample evaluation set built from VLN benchmarks to audit landmark-vision alignment
+    arxiv: '2611.36423'
 - id: t13
   columns:
   - Benchmark
@@ -7989,6 +8098,12 @@ tables:
     - Sim (Isaac Sim)
     - 507 warehouse UAV flights; target approach and person following; benchmarks SmolVLA, GR00T, pi0, OpenVLA.
     arxiv: '2610.08526'
+  - cells:
+    - 🆕 **360UAV-ETrack**
+    - '2026'
+    - Sim
+    - 'Panoramic UAV tracking: 2,652 sequences, over 1.73 million observations, eight tracking tasks, 150 held-out closed-loop scenarios'
+    arxiv: '2611.33934'
 - id: t14
   columns:
   - Benchmark
@@ -8969,6 +9084,30 @@ tables:
     - QA (simulator-grounded views)
     - 922 questions, seven types; compares RGB, depth, panoramic, top-down representations for imagined spatial reasoning.
     arxiv: '2610.37437'
+  - cells:
+    - 🆕 **Clinical3D-Bench**
+    - '2026'
+    - QA (sim)
+    - 3,368 questions of eight types on egocentric walkthroughs of 373 hospital-room layouts
+    arxiv: '2611.32094'
+  - cells:
+    - 🆕 **ROAM-Bench**
+    - '2026'
+    - Sim
+    - 'Active spatial intelligence under robot motion and collision constraints: 250 validated tasks, 11 types, 27 indoor environments'
+    arxiv: '2611.33143'
+  - cells:
+    - 🆕 **SpatialToM**
+    - '2026'
+    - QA (VirtualHome)
+    - 'Embodied spatial theory of mind: 1,172 questions, 14 task types in three tiers (perception, cognition, action)'
+    arxiv: '2611.36849'
+  - cells:
+    - 🆕 **Lost on Campus**
+    - '2026'
+    - Real2Sim (3DGS)
+    - Embodied spatial reasoning of VLMs in large outdoor 3D scenes reconstructed with Gaussian splatting
+    arxiv: '2611.33145'
 - id: t15
   columns:
   - Benchmark
@@ -9827,6 +9966,36 @@ tables:
     - Sim (240 Hz physics)
     - 'MLLM drives a simulated humanoid facing sudden household hazards: 17 event families, 1,000+ reproducible scenes, adversarial objects (foam anvil, steel apple)'
     arxiv: '2609.10895'
+  - cells:
+    - 🆕 **WorldLeague**
+    - '2026'
+    - Sim
+    - 60 simulated robot tasks scored by progress toward the physical goal; 13 AI systems compared
+    arxiv: '2611.30989'
+  - cells:
+    - 🆕 **RoboARC**
+    - '2026'
+    - Sim (MuJoCo)
+    - 90 physical-puzzle tasks in six constraint types over rigid and soft materials on three robots; seven coding agents and four VLA policies
+    arxiv: '2611.33390'
+  - cells:
+    - 🆕 **LEAF**
+    - '2026'
+    - Sim (LIBERO scenes)
+    - 40 manipulation tasks with hidden traps that cannot be solved by repeating the first strategy
+    arxiv: '2611.36670'
+  - cells:
+    - 🆕 **EmbodiedMonitor**
+    - '2026'
+    - Sim
+    - Whether embodied agents can assess their own performance before, during and after a task
+    arxiv: '2611.37053'
+  - cells:
+    - 🆕 **EmbodiedExploreGym**
+    - '2026'
+    - Sim (UnrealZoo)
+    - Configurable 3D environment for tasks that link exploration, information gathering and later decisions
+    arxiv: '2611.36464'
 - id: t16
   columns:
   - Benchmark
@@ -10716,6 +10885,30 @@ tables:
     - Sim (InteractiveWorld)
     - 120 multi-turn egocentric tasks, six categories; 12 MLLMs guide simulated human, scored by state-based rewards.
     arxiv: '2610.33966'
+  - cells:
+    - 🆕 **DeCoNav-Act**
+    - '2026'
+    - Sim
+    - 'Language-guided multi-robot mobile manipulation: 350 homogeneous and 150 heterogeneous tasks, each verified by joint reference execution'
+    arxiv: '2611.32683'
+  - cells:
+    - 🆕 **MRBench**
+    - '2026'
+    - Sim (Isaac Sim)
+    - 'Physical necessity reasoning in heterogeneous multi-robot manipulation: eight tasks, each under five configurations'
+    arxiv: '2611.32803'
+  - cells:
+    - 🆕 **LUDIUS**
+    - '2026'
+    - Sim
+    - 'Embodied social intelligence in household human-robot interaction: 15 skills; six editions, each spanning one simulated week'
+    arxiv: '2611.34328'
+  - cells:
+    - 🆕 **AIRIS**
+    - '2026'
+    - QA (video)
+    - 'Social embodied intelligence in egocentric streaming video: 8,000 questions on 357 clips'
+    arxiv: '2611.34347'
 - id: t17
   columns:
   - Benchmark
@@ -11351,6 +11544,18 @@ tables:
     - Hardware-in-the-loop UAV safety assessment with fault scenarios, standardized procedures and fault dataset.
     title: 'RflySimSaT: A Safety Assessment Platform for UAVs Based on Hardware-in-the-Loop Simulation'
     link: '[Paper](https://doi.org/10.1109/tase.2026.3651543)'
+  - cells:
+    - 🆕 **SayDo**
+    - '2026'
+    - Sim
+    - 'Safety of frontier VLMs used as robot controllers, from chat to closed-loop control: six VLMs, 11,480 episodes'
+    arxiv: '2611.30957'
+  - cells:
+    - 🆕 **EmbodiSafety**
+    - '2026'
+    - QA (generated video)
+    - 'Risk understanding and response: 1,092 snapshot tasks and 540 trajectory tasks across 844 visual scenarios'
+    arxiv: '2611.33054'
   - cells:
     - See also §2 (VLA-RISK, Eva-VLA, VLA-Fool) and §5 (SoftVTBench safety metric)
     - '|'
