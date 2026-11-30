@@ -7016,8 +7016,8 @@ tables:
     - 2026 / NeurIPS
     - Sim (Unreal)
     - End-to-end 3D socially-aware person following (perception + planning)
-    link: '[NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139022)'
-    no_paper: true
+    link: '[arXiv:2611.32579](https://arxiv.org/abs/2611.32579) · [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139022)'
+    arxiv: '2611.32579'
   - cells:
     - 🆕 **RescueBench**
     - '2026'
