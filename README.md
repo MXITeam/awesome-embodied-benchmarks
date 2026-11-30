@@ -7,7 +7,7 @@
 **Last updated: 2026-11** · Entries marked 🆕 appeared in 2026 · 🔥 = widely used / de-facto standard · `Sim` / `Real` / `Real2Sim` / `QA` = evaluation modality
 
 > [!NOTE]
-> **Citations** (from [Semantic Scholar](https://www.semanticscholar.org/), falling back to [OpenAlex](https://openalex.org/)) are refreshed **daily** by a [GitHub Action](.github/workflows/update-metrics.yml) · last refresh: **2026-11-29 12:49 UTC**.
+> **Citations** (from [Semantic Scholar](https://www.semanticscholar.org/), falling back to [OpenAlex](https://openalex.org/)) are refreshed **daily** by a [GitHub Action](.github/workflows/update-metrics.yml) · last refresh: **2026-11-30 14:33 UTC**.
 > **GitHub ⭐** badges are rendered live by [shields.io](https://shields.io/) on every page view.
 > Repos not listed by hand are auto-discovered from the paper's Hugging Face / arXiv page. `arXiv search` links mark papers whose arXiv ID has not been verified yet.
 > **Code** and **Data** link to what the authors have released. *Data* means what the benchmark tests on: tasks, scenes, questions or demonstrations. *Tasks in code*: code found, but no separate data files. *Same-name dataset (unverified)*: a Hugging Face dataset with the same name, uploader not checked. *Announced*: the paper says it is or will be released, with no link found. *Not found* does not mean closed. Links were matched by script and only a sample was checked by hand. So far, of 1,797 rows checked by 2026-11-25, 872 have code, 778 have data or test files, 706 have both, and nothing was found for 548.
@@ -82,26 +82,26 @@ Auto-generated top 20 (each benchmark / repo counted once).
 
 | # | Most cited | Citations | Most starred | Stars |
 |---|---|---|---|---|
-| 1 | LIBERO | [2,499](https://www.semanticscholar.org/paper/98cfd7b1b29453c4e82536f5afdc6ddc58bbb1b3) | [Distracting Control Suite](https://github.com/google-research/google-research) | 39,584 |
-| 2 | Habitat | [2,350](https://www.semanticscholar.org/paper/b4a35e548de27b6924e5f2ee41d37238a5c4a1d5) | [MuJoCo / MuJoCo Playground](https://github.com/google-deepmind/mujoco) | 18,579 |
-| 3 | Room-to-Room (R2R) | [2,171](https://www.semanticscholar.org/paper/c37c23b12e00168833eccff8025a830ce27c5abc) | [Gymnasium MuJoCo](https://github.com/Farama-Foundation/Gymnasium) | 12,868 |
-| 4 | D4RL — Franka Kitchen | [2,053](https://www.semanticscholar.org/paper/cd4db2d18d96fc1380f6cf379ead49c5492d8d50) | [NVIDIA Isaac Sim / Isaac Lab](https://github.com/isaac-sim/IsaacLab) | 8,747 |
-| 5 | Meta-World | [1,980](https://www.semanticscholar.org/paper/0bc855f84668b35cb65618d996d09f6e434d28c9) | [DeepMind Control Suite](https://github.com/google-deepmind/dm_control) | 4,733 |
-| 6 | rllab | [1,878](https://www.semanticscholar.org/paper/1464776f20e2bccb6182f183b5ff2e15b0ae5e56) | [Habitat-Sim / Habitat-Lab](https://github.com/facebookresearch/habitat-sim) | 3,846 |
+| 1 | LIBERO | [2,499](https://www.semanticscholar.org/paper/98cfd7b1b29453c4e82536f5afdc6ddc58bbb1b3) | [Distracting Control Suite](https://github.com/google-research/google-research) | 39,603 |
+| 2 | Habitat | [2,350](https://www.semanticscholar.org/paper/b4a35e548de27b6924e5f2ee41d37238a5c4a1d5) | [MuJoCo / MuJoCo Playground](https://github.com/google-deepmind/mujoco) | 18,610 |
+| 3 | Room-to-Room (R2R) | [2,174](https://www.semanticscholar.org/paper/c37c23b12e00168833eccff8025a830ce27c5abc) | [Gymnasium MuJoCo](https://github.com/Farama-Foundation/Gymnasium) | 12,872 |
+| 4 | D4RL — Franka Kitchen | [2,053](https://www.semanticscholar.org/paper/cd4db2d18d96fc1380f6cf379ead49c5492d8d50) | [NVIDIA Isaac Sim / Isaac Lab](https://github.com/isaac-sim/IsaacLab) | 8,759 |
+| 5 | Meta-World | [1,981](https://www.semanticscholar.org/paper/0bc855f84668b35cb65618d996d09f6e434d28c9) | [DeepMind Control Suite](https://github.com/google-deepmind/dm_control) | 4,733 |
+| 6 | rllab | [1,878](https://www.semanticscholar.org/paper/1464776f20e2bccb6182f183b5ff2e15b0ae5e56) | [Habitat-Sim / Habitat-Lab](https://github.com/facebookresearch/habitat-sim) | 3,844 |
 | 7 | ALFWorld | [1,626](https://www.semanticscholar.org/paper/398a0625e8707a0b41ac58eaec51e8feb87dd7cb) | [Habitat 2.0 — Home Assistant Benchmark](https://github.com/facebookresearch/habitat-lab) | 3,196 |
-| 8 | DeepMind Control Suite | [1,614](https://www.semanticscholar.org/paper/a9a3ed69c94a3e1c08ef1f833d9199f57736238b) | [RoboTwin](https://github.com/RoboTwin-Platform/RoboTwin) | 3,087 |
-| 9 | DROID | [1,463](https://www.semanticscholar.org/paper/ee5070fe52fd17da9a89d3f342fb07cc9ae51afe) | [robosuite](https://github.com/ARISE-Initiative/robosuite) | 2,725 |
-| 10 | WorldSimBench | [1,375](https://www.semanticscholar.org/paper/bc2ddba47a9d6b378abd8a8584849f3e4c410f24) | [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO) | 2,585 |
+| 8 | DeepMind Control Suite | [1,614](https://www.semanticscholar.org/paper/a9a3ed69c94a3e1c08ef1f833d9199f57736238b) | [RoboTwin](https://github.com/RoboTwin-Platform/RoboTwin) | 3,089 |
+| 9 | DROID | [1,463](https://www.semanticscholar.org/paper/ee5070fe52fd17da9a89d3f342fb07cc9ae51afe) | [robosuite](https://github.com/ARISE-Initiative/robosuite) | 2,726 |
+| 10 | WorldSimBench | [1,375](https://www.semanticscholar.org/paper/bc2ddba47a9d6b378abd8a8584849f3e4c410f24) | [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO) | 2,588 |
 | 11 | Open X-Embodiment | [1,333](https://www.semanticscholar.org/paper/ef7d31137ef06c5be8c2824ecc5af6ce3358cc8f) | [Open X-Embodiment](https://github.com/google-deepmind/open_x_embodiment) | 2,109 |
 | 12 | ALFRED | [1,319](https://www.semanticscholar.org/paper/f4cf4246f3882aa6337e9c05d5675a3b8463a32e) | [Meta-World](https://github.com/Farama-Foundation/Metaworld) | 1,910 |
-| 13 | RLBench | [1,260](https://www.semanticscholar.org/paper/a2fdfda785b3a2a0178d174daa515377c531f222) | [RoboCasa](https://github.com/robocasa/robocasa) | 1,893 |
+| 13 | RLBench | [1,260](https://www.semanticscholar.org/paper/a2fdfda785b3a2a0178d174daa515377c531f222) | [RoboCasa](https://github.com/robocasa/robocasa) | 1,899 |
 | 14 | RoboMimic | [1,244](https://www.semanticscholar.org/paper/3032844d6ac6882ccb03e7a2c22a0026b210ac05) | [RoboVerse](https://github.com/RoboVerseOrg/RoboVerse) | 1,884 |
-| 15 | Embodied Navigation Evaluation (SPL) | [1,179](https://www.semanticscholar.org/paper/6654ba1d3e61cdf5f4decc7464436046cf602ed1) | [RLBench](https://github.com/stepjam/RLBench) | 1,838 |
-| 16 | Gibson | [1,089](https://www.semanticscholar.org/paper/e89a4fe6e8286eccedd702216153f0f248adb151) | [AI2-THOR / ProcTHOR](https://github.com/allenai/ai2thor) | 1,835 |
-| 17 | RoboCup | [1,056](https://www.semanticscholar.org/paper/55ab2b325da10b4d46b69a7673e32823a9706a32) | [GenieSim 3.0](https://github.com/AgibotTech/genie_sim) | 1,830 |
-| 18 | BridgeData V2 | [1,044](https://www.semanticscholar.org/paper/6a375be82efc01ec4ed73334655935a56ba82d38) | [BEHAVIOR-1K](https://github.com/StanfordVL/BEHAVIOR-1K) | 1,813 |
-| 19 | GraspNet-1Billion | [994](https://www.semanticscholar.org/paper/f76c9834a249a97ebcaf225a216c6076032af99c) | [D4RL — Franka Kitchen](https://github.com/Farama-Foundation/D4RL) | 1,712 |
-| 20 | VSI-Bench | [980](https://www.semanticscholar.org/paper/376461a2c049f6fa51a4303853fdc672e4d07a0d) | [RoboMimic](https://github.com/ARISE-Initiative/robomimic) | 1,612 |
+| 15 | Embodied Navigation Evaluation (SPL) | [1,180](https://www.semanticscholar.org/paper/6654ba1d3e61cdf5f4decc7464436046cf602ed1) | [GenieSim 3.0](https://github.com/AgibotTech/genie_sim) | 1,847 |
+| 16 | Gibson | [1,089](https://www.semanticscholar.org/paper/e89a4fe6e8286eccedd702216153f0f248adb151) | [RLBench](https://github.com/stepjam/RLBench) | 1,838 |
+| 17 | RoboCup | [1,056](https://www.semanticscholar.org/paper/55ab2b325da10b4d46b69a7673e32823a9706a32) | [AI2-THOR / ProcTHOR](https://github.com/allenai/ai2thor) | 1,834 |
+| 18 | BridgeData V2 | [1,044](https://www.semanticscholar.org/paper/6a375be82efc01ec4ed73334655935a56ba82d38) | [BEHAVIOR-1K](https://github.com/StanfordVL/BEHAVIOR-1K) | 1,814 |
+| 19 | GraspNet-1Billion | [996](https://www.semanticscholar.org/paper/f76c9834a249a97ebcaf225a216c6076032af99c) | [D4RL — Franka Kitchen](https://github.com/Farama-Foundation/D4RL) | 1,712 |
+| 20 | VSI-Bench | [980](https://www.semanticscholar.org/paper/376461a2c049f6fa51a4303853fdc672e4d07a0d) | [RoboMimic](https://github.com/ARISE-Initiative/robomimic) | 1,613 |
 
 ---
 
