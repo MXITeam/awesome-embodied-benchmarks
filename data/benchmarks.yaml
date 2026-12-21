@@ -945,6 +945,116 @@ tables:
     - Sim
     - 80 conveyor-belt tasks in 16 skill categories, each run at 13 belt speeds (0.10-0.40 m/s) and against a static counterpart
     arxiv: '2611.30637'
+  - cells:
+    - 🆕 **RoboBuilder**
+    - '2026'
+    - Sim
+    - Short- and long-horizon precision assembly tasks drawn from the mechanical assembly literature
+    arxiv: '2611.41336'
+  - cells:
+    - 🆕 **UnloadBench**
+    - '2026'
+    - Sim
+    - Closed-loop, ground-truth-free benchmark for robotic truck unloading and depalletizing with simulator-verified scoring
+    arxiv: '2612.02100'
+  - cells:
+    - 🆕 **RoboMetriX**
+    - '2026'
+    - Sim
+    - 20 manipulation tasks with episode-varying numerical constraints on lengths, angles, areas and volumes, for VLMs
+    arxiv: '2612.08560'
+  - cells:
+    - 🆕 **PhysQuant**
+    - '2026'
+    - Sim
+    - Dataset and benchmark of 50K trajectories in nine task families for quantitative understanding, control and planning in VLAs
+    arxiv: '2612.11964'
+  - cells:
+    - 🆕 **RoboCommons**
+    - '2026'
+    - Sim (multi-framework)
+    - Language-driven harness that turns user-specified behaviours into verified tasks in a shared repository, for open-ended evaluation
+    arxiv: '2612.12064'
+  - cells:
+    - 🆕 **BOT-Scale**
+    - '2026'
+    - Framework (traceable scoring)
+    - Traceable manipulation scoring from outcome-conditioned penalties over 12 behavioral factors; BOT-Events dataset with eight-rater quality scores and factor-event annotations
+    arxiv: '2611.34297'
+  - cells:
+    - 🆕 **EoL3D**
+    - '2026'
+    - Real
+    - 2,748 disassembly steps over 66 end-of-life desktops with four views, over 180k QA pairs and 1,808 robot demonstrations; benchmarks vision models, VLMs and VLA policies
+    arxiv: '2611.41449'
+  - cells:
+    - 🆕 **VLA-HIL**
+    - '2026'
+    - Sim (Isaac Sim)
+    - Hardware-in-the-loop evaluation of VLA policies on embedded platforms; SmolVLA on grasping and pushing with a Jetson Orin NX, measuring latency, energy and task success
+    arxiv: '2612.13613'
+  - cells:
+    - 🆕 **RoboRookie**
+    - '2026'
+    - Sim
+    - Dual-arm tabletop search for hidden objects with unknown target count, including target-free episodes, over 5 occlusion scenarios and three observation tracks
+    arxiv: '2612.26252'
+  - cells:
+    - 🆕 **MIRACLE**
+    - '2026'
+    - Sim + Real
+    - Imitation from actionless demonstrations under embodiment shift; 600 physical Franka trials, simulation score 1.00 maps to 0.00-0.70 on hardware
+    arxiv: '2612.16936'
+    github: Alonso94/MIRACLE
+  - cells:
+    - 🆕 **RoboCasa-ICL**
+    - '2026'
+    - Sim (RoboCasa)
+    - In-context generalization to novel compositions and unseen objects or targets; ST-ICL reaches 28.9% on unseen tasks
+    arxiv: '2612.28200'
+  - cells:
+    - 🆕 **OPTIC**
+    - '2026'
+    - Sim
+    - Tests whether in-context imitation policies follow the demonstrated object or position; 6 policies on placement, pouring and insertion at 3 generalization levels keep only 1.7% success in Object-follow
+    arxiv: '2612.16879'
+  - cells:
+    - 🆕 **PartNet-Mani**
+    - '2026'
+    - Sim
+    - Articulated-object manipulation benchmark from an automated pipeline, used to test generalization across objects alongside the RoboCasa365 articulated subset
+    arxiv: '2612.21448'
+  - cells:
+    - 🆕 **RoboIAD-40**
+    - 2026 / AAAI 2027
+    - Sim
+    - 40-category benchmark of robotic industrial anomaly detection with a 7-DoF arm and wrist camera; passive mode reaches 0.899 object AUROC
+    arxiv: '2612.24290'
+  - cells:
+    - 🆕 **Space robot path tracking**
+    - 2026 / IEEE Access
+    - Sim (Simulink/Simscape)
+    - Six deep RL algorithms benchmarked on Cartesian path tracking of a free-floating space manipulator with runtime safety monitoring; only TRPO completes all ten runs by default
+    arxiv: '2612.27559'
+  - cells:
+    - 🆕 **MetricComp-Bench**
+    - '2026'
+    - Sim
+    - Six task families under geometric and compositional distribution shifts; 218 simulated conditions, VGMP reaches 83.9% against 50.9% for the best fine-tuned pi0.5 baseline
+    arxiv: '2612.21781'
+  - cells:
+    - 🆕 **RUABench**
+    - '2026'
+    - Sim
+    - 73 dynamic task configurations, four embodiments and four timing modes binding simulation time to inference latency; steep real-time degradation for robot-use agents
+    arxiv: '2612.25287'
+  - cells:
+    - 🆕 **FetchBench++**
+    - '2026'
+    - Sim (MuJoCo)
+    - Collision-free retrieval from cluttered shelves, drawers and bins; 52 tasks, 74 runs over six paradigms, best open-source modular pipeline solves 21.2%
+    arxiv: '2612.25782'
+    github: IRMVLab/fetchbench-protocol
 - id: t02
   columns:
   - Benchmark
@@ -1800,6 +1910,66 @@ tables:
     - Mirror-free baseline against single-mirror, dual-mirror and mirrored-tabletop conditions; five policies
     arxiv: '2611.33010'
     github: iPPLab/robodojo-mirror
+  - cells:
+    - 🆕 **LumiBench**
+    - '2026'
+    - Sim (RoboTwin 2.0)
+    - Illumination-centric diagnostic benchmark with paired nominal-perturbed rollouts and severity sweeps
+    arxiv: '2612.01180'
+  - cells:
+    - 🆕 **LiRA-Bench**
+    - '2026'
+    - Sim
+    - 'Lighting robustness: 7 tasks, 31 single-factor dimensions, 9 compound conditions, 3 severity levels'
+    arxiv: '2612.02179'
+  - cells:
+    - 🆕 **EmbodiVerse**
+    - '2026'
+    - Sim (Real2Sim)
+    - 1,000 tasks across 143 embodiments for open-world embodiments, with disruptions beyond ideal conditions
+    arxiv: '2612.04362'
+  - cells:
+    - 🆕 **Robo3DSG**
+    - '2026'
+    - Sim
+    - Spatial understanding of VLAs measured at the scene-graph level, when identical objects are rearranged
+    arxiv: '2612.09378'
+  - cells:
+    - 🆕 **LIBERO-MOR**
+    - '2026'
+    - Sim (LIBERO)
+    - 22 perturbations at 3 severity levels across vision, language, proprioception, action execution and environment on 40 tasks; 7 VLA models show large robustness gaps
+    arxiv: '2611.28867'
+  - cells:
+    - 🆕 **Corrective Text for Driving VLAs**
+    - '2026'
+    - Open-loop (driving scenes)
+    - Four driving VLAs on 200 turn-approaching scenes under 23 navigation-text conditions; explicit corrections do not remove motion toward withdrawn turns
+    arxiv: '2612.02825'
+  - cells:
+    - 🆕 **DemoShift-Bench**
+    - '2026'
+    - Human demo videos → robot rollouts
+    - In-context-learning robot policies from human demonstration videos under shifts in viewpoint, speed, distractors, specification and cross-modal conflict; 12-14 point average success drop
+    arxiv: '2612.08887'
+  - cells:
+    - 🆕 **Sketch**
+    - '2026'
+    - Sim + Real
+    - Modular harness leaving only grasping to the policy; 8 VLAs on LIBERO-PRO position swap give 21% to 87% task success
+    arxiv: '2612.21161'
+  - cells:
+    - 🆕 **LIBERO-Belt**
+    - '2026'
+    - Sim + Real (LIBERO)
+    - Moving targets on a conveyor and repeated cycles; 6 VLAs with charged inference latency; latency changes model ranking
+    arxiv: '2612.25945'
+  - cells:
+    - 🆕 **ToyBlocks**
+    - '2026'
+    - Sim
+    - Framework for contact-rich block manipulation with withheld task space and oracle swaps; fine-tuned VLAs generalize poorly to withheld workspace regions and stack heights
+    arxiv: '2612.27334'
 - id: t03
   columns:
   - Benchmark
@@ -2362,6 +2532,43 @@ tables:
     - Sim (BEHAVIOR-1K, ManiSkill)
     - '29 task families in three tiers, each run twice: with the world paused while the model thinks, and with it running'
     arxiv: '2611.30047'
+  - cells:
+    - 🆕 **Periphery-Bench**
+    - '2026'
+    - Sim
+    - Procedurally generated household environments with 24 tasks and unannounced patterns; tests what four multimodal agents notice, remember and report beyond the task
+    arxiv: '2611.39243'
+  - cells:
+    - 🆕 **RoboEscape**
+    - '2026'
+    - Sim (Isaac Sim)
+    - Generated escape rooms for long-horizon robot-use agents, 100 levels in five tiers; 11 models, best escape rate 60% single-room and 18.8% multi-room
+    arxiv: '2612.02012'
+  - cells:
+    - 🆕 **DexMemArena**
+    - '2026'
+    - Sim + Real
+    - Visual and tactile memory in 18 simulated tasks, 4 hand embodiments, 720 demos, plus 7 physical tasks; best baseline 30.7% in simulation
+    arxiv: '2612.21537'
+  - cells:
+    - 🆕 **MOSAIC**
+    - '2026'
+    - Sim
+    - 'Late-bound manipulation: shared history with different later instructions and annotated relevant events; selective recall helps temporal and relational tasks'
+    arxiv: '2612.27226'
+  - cells:
+    - 🆕 **SABench**
+    - 2026 / RA-L
+    - Sim
+    - Controlled benchmark of history-based disambiguation under recurring observations, without colour, digit or language cues, for state-ambiguous manipulation
+    arxiv: '2612.20459'
+  - cells:
+    - 🆕 **CapabilityBench**
+    - 2026 / EACL 2027 Findings
+    - Sim (LivingGrid)
+    - '23 lifelong household scenarios in four clusters: manipulation, memory, dynamic adaptation, temporal action; tests SayPlan, LookPlanGraph, AutoGPT+P and ReAct'
+    arxiv: '2612.23203'
+    github: CognitiveAISystems/CapabilityBench
 - id: t04
   columns:
   - Benchmark
@@ -3042,6 +3249,43 @@ tables:
     - —
     - Diagnostic benchmark for bimanual occluded grasping along four dimensions
     arxiv: '2611.37091'
+  - cells:
+    - 🆕 **DexUnison**
+    - '2026'
+    - Sim
+    - Simulation benchmark of 100 tabletop dexterous-hand tasks with an automated data engine
+    arxiv: '2612.03165'
+  - cells:
+    - 🆕 **WET-OP Bench**
+    - '2026'
+    - Sim
+    - 20 dual-arm wet-lab tasks that couple manipulation with evolving experimental states
+    arxiv: '2612.05836'
+  - cells:
+    - 🆕 **HIVE-Bench**
+    - '2026'
+    - Sim/Real (encoder comparison)
+    - Compares 20 vision encoders from seven families with one shared flow-matching policy on 24 egocentric bimanual tasks using patch-level tokens
+    arxiv: '2611.30813'
+  - cells:
+    - 🆕 **GESTO**
+    - '2026'
+    - Sim
+    - 27 simulated dual-arm tasks where a rendered hand gesture supplies the object, order, set or motion constraint; eight policies reach at most 18.5% category success
+    arxiv: '2612.01063'
+  - cells:
+    - 🆕 **RGMC 2027**
+    - 2027 / ICRA
+    - Real (competition)
+    - '12th grasping and manipulation competition at ICRA 2027 with 5 tracks: pick-in-clutter, human-to-robot handovers, cloud robotics, mobile manipulation, simulation-sorting'
+    link: '[Website](https://sites.google.com/view/rgmcomp)'
+    no_paper: true
+  - cells:
+    - 🆕 **DebrisBench**
+    - '2026'
+    - Sim + Real
+    - Grasping in 1,400 held-out simulated debris scenes, recognition on real photographs, and sorting; zero-shot VLMs reach at most 77.5% on single pieces
+    arxiv: '2612.16100'
 - id: t05
   columns:
   - Benchmark
@@ -3656,6 +3900,26 @@ tables:
     - Sim
     - Visuo-tactile simulator, benchmark and policy, checked against indentation and real-sensor sliding tests
     arxiv: '2611.32476'
+  - cells:
+    - 🆕 **FINEST**
+    - '2026'
+    - Sim
+    - Submillimeter insertion benchmark that varies exploratory demonstrations and force feedback
+    arxiv: '2612.04960'
+  - cells:
+    - 🆕 **RoboTouch**
+    - '2026'
+    - Sim
+    - 14 controlled tactile faults on 4 vision-tactile models over 8 tasks (406 conditions); faults cut relative success by 8.5-41.2%
+    arxiv: '2612.24575'
+    github: yanglei18/RoboTouch
+  - cells:
+    - 🆕 **ForceLab**
+    - '2026'
+    - Sim
+    - Eight contact-rich tasks with unified vision, force/torque and action interfaces; multi-step force input lifts mean success by 11.50 points over a single step
+    arxiv: '2612.28978'
+    github: Linqi-Han/ForceLab
 - id: t07
   columns:
   - Benchmark
@@ -4124,6 +4388,54 @@ tables:
     - Real (multiple robot platforms)
     - 100 detail-oriented long-tail manipulation tasks differentiating VLA models across robot platforms.
     arxiv: '2601.11421'
+  - cells:
+    - 🆕 **RoboGrade**
+    - '2026'
+    - Real-world (episodes)
+    - About 2,300 manipulation episodes from 23 sources and 15 embodiments, scored on completion, progress, harmful events, retries and recoverability
+    arxiv: '2611.40931'
+  - cells:
+    - 🆕 **SAGE-LabBench**
+    - '2026'
+    - Real-world
+    - 'Real-robot wet-lab benchmark: ten tasks on two embodiments, 2,000 demonstrations (53.67 h)'
+    arxiv: '2612.01851'
+  - cells:
+    - 🆕 **PrototypeBench (PBench)**
+    - '2026'
+    - Real-world
+    - Real-world platform with 3D-printed task fixtures, automated scene switching and process assessment of execution video
+    arxiv: '2612.13404'
+  - cells:
+    - 🆕 **Practice Is Not Free**
+    - '2026'
+    - Real
+    - Low-cost SO-101 testbed logging time, joint travel and human interventions of reset-free practice; fixed retry limit did not cut time lost to failures
+    arxiv: '2611.19979'
+  - cells:
+    - 🆕 **RRM-Bench-1K**
+    - '2026'
+    - Real
+    - 1,117 real-robot videos with task-state and camera-evidence labels, four contrast suites, 27 reward-model evaluators compared; also surveys 114 methods
+    arxiv: '2611.20741'
+  - cells:
+    - 🆕 **ScaleEvals**
+    - '2026'
+    - Real
+    - 'Reset-free autonomous-play evaluation of generalist policies: 3,000+ physical rollouts on DROID and YAM, 90.7% VLM grader agreement, ranking r=0.94 with manual evaluation'
+    arxiv: '2611.28411'
+  - cells:
+    - 🆕 **SealedLoop**
+    - '2026'
+    - Sim + Real
+    - Sealed out-of-loop judges for self-improving policies on LIBERO, NAVSIM and a real vehicle; accepted 11 of 12 real driving gains and none of 59 losses
+    arxiv: '2611.33794'
+  - cells:
+    - 🆕 **FoosBench**
+    - '2026'
+    - Real
+    - Real foosball table with two robots; Elo ranking from full games and a language-instruction task, run without human supervision
+    arxiv: '2612.15836'
 - id: t08
   columns:
   - Benchmark
@@ -4712,6 +5024,153 @@ tables:
     - Sim (Real2Sim)
     - 10,807 resettable physics environments built from real videos; 500 held-out expert-verified tasks form a zero-shot benchmark
     arxiv: '2611.31002'
+  - cells:
+    - 🆕 **WorldOlympiad 2.0**
+    - '2026'
+    - World model
+    - Embodied world-model evaluation with a self-evolving agent harness and continuous action evaluation
+    arxiv: '2611.41757'
+  - cells:
+    - 🆕 **ShiftWM-Bench**
+    - '2026'
+    - World model
+    - Planning with frozen latent world models under four hidden within-episode dynamics shifts in manipulation and navigation
+    arxiv: '2612.01237'
+  - cells:
+    - 🆕 **ContextWorld**
+    - '2026'
+    - World model
+    - In-context dynamics adaptation of action-conditioned latent world models, via paired counterfactual evaluations
+    arxiv: '2612.01530'
+  - cells:
+    - 🆕 **WBench-Long**
+    - '2026'
+    - World model
+    - 840 first-person navigation sessions in 120 environments, from one minute to one hour, for interactive world models
+    arxiv: '2612.05396'
+  - cells:
+    - 🆕 **SirenScene**
+    - '2026'
+    - World model (driving)
+    - 'Video world models in emergency-vehicle encounters: whether surrounding vehicles adapt to warning signals'
+    arxiv: '2612.06567'
+  - cells:
+    - 🆕 **RoboShadow**
+    - '2026'
+    - Sim (calibrated to real)
+    - Simulator calibrated to a real dual-arm workbench, checking whether sim scores transfer and policies of different speeds compare fairly
+    arxiv: '2612.09980'
+  - cells:
+    - 🆕 **RoboWorld100**
+    - '2026'
+    - World model
+    - Robot world models learned and evaluated from diverse human play data
+    arxiv: '2612.11069'
+  - cells:
+    - 🆕 **WorldTruth**
+    - '2026'
+    - World model
+    - 'Failure fidelity: whether robot world models simulate action failures instead of hallucinating success, with a failure-mode taxonomy'
+    arxiv: '2612.11851'
+  - cells:
+    - 🆕 **WorldAA**
+    - '2026'
+    - World model
+    - Unified framework and leaderboard to compare world models, world action models, VLAs and video models
+    arxiv: '2612.13258'
+  - cells:
+    - 🆕 **RobotArena-inf 360**
+    - '2026'
+    - Real2Sim (digital twin)
+    - 'Simulation-native evaluation: a single real image becomes an interactive 3D digital twin with agentic scoring'
+    arxiv: '2612.15479'
+  - cells:
+    - 🆕 **DriveOddsBench**
+    - '2026'
+    - World model (video)
+    - 'Pre-registered test of whether driving video world models match real-world odds: 11 models, 200 Argoverse 2 histories, 35,200 futures; none aligned'
+    arxiv: '2611.29275'
+  - cells:
+    - 🆕 **AxE Bench**
+    - '2026'
+    - World model (video)
+    - Agent-environment generalization of video world models over eight condition factors with paired variants; 20 models, best AxE Score 7.10
+    arxiv: '2611.30120'
+  - cells:
+    - 🆕 **DexWM-Bench**
+    - '2026'
+    - World model
+    - Dexterous world models evaluated on fine-grained control accuracy, interaction fidelity and downstream execution utility; compares video generators, action-conditioned models and world action models
+    arxiv: '2611.38699'
+  - cells:
+    - 🆕 **WM-TRUST**
+    - '2026'
+    - World model
+    - Audits world model trustworthiness along eight dimensions including privacy, hallucination, fairness and causality across surgery, driving and robotics
+    arxiv: '2612.00270'
+    github: yagmurtrkmn/WM-Trust
+  - cells:
+    - 🆕 **UAVX**
+    - '2026'
+    - World model
+    - 4D semantic occupancy generation for UAV world modeling under 6-DoF trajectories; six methods benchmarked, best temporal consistency 65.31%
+    arxiv: '2612.08574'
+  - cells:
+    - 🆕 **SWAP**
+    - '2026'
+    - World model
+    - Counterfactual test of contact world models using one observed touch and two replays of the same action, on ManiSkill holdouts with state and V-JEPA 2.1 readouts
+    arxiv: '2612.11970'
+  - cells:
+    - 🆕 **ActBench**
+    - '2026'
+    - World model (action-conditioned)
+    - Trajectory-based test of action following in 9 world models; average errors of 69.8% in direction and 108.8% in magnitude
+    arxiv: '2612.13170'
+  - cells:
+    - 🆕 **TwinTrial**
+    - '2026'
+    - World model (Real2Sim)
+    - Paired open- and closed-loop protocol on 419 real Franka DROID trials; a world model ranks policies exactly but errs on 46% of verdicts
+    arxiv: '2612.26425'
+  - cells:
+    - 🆕 **DriveVerse Benchmark**
+    - '2026'
+    - Closed-loop (video world model)
+    - 90 Waymo-grounded conflict scenarios; across 720 rollouts eight driving policies reach only 20-50% success
+    arxiv: '2612.17071'
+  - cells:
+    - 🆕 **SAFE**
+    - '2026'
+    - World model (surgical video)
+    - Command response and consequence accuracy of surgical video world models over 5 datasets; open models keep 50-98% of logged motion under stop commands
+    arxiv: '2612.25474'
+  - cells:
+    - 🆕 **LotusTea-Bench**
+    - '2026'
+    - World model (video)
+    - Interaction-induced state memory in action-conditioned video world models; 1,947 instances, 53 task categories, 15 settings, best Memory Score below 55
+    arxiv: '2612.28941'
+  - cells:
+    - 🆕 **WorldAtlas**
+    - '2026'
+    - World model
+    - 'Unified world-generation benchmark: 5,000 image-conditioned specifications, 44 models/variants, 113 leaderboard runs; visual quality often comes with weak camera control or implausible dynamics'
+    arxiv: '2612.29238'
+    github: OpenEnvision/WorldAtlas
+  - cells:
+    - 🆕 **3DSceneBench**
+    - '2026'
+    - Sim (generated worlds)
+    - Coding agents build one 3D world per room; 49 scenes, 471 public tasks, 36,871 object tests, 10 models; best functionality score 42.1
+    arxiv: '2612.25847'
+  - cells:
+    - 🆕 **DriveMirror**
+    - '2026'
+    - Sim (Blender, driving)
+    - Executable Blender driving-scene construction from video or image plus text; 15 coding agents, fidelity pass rates peak at 59.4% (V2C) and 71.0% (IT2C)
+    arxiv: '2612.29442'
+    github: H-EmbodVis/DriveMirror
 - id: t09
   columns:
   - Benchmark
@@ -5223,6 +5682,52 @@ tables:
     - Sim (spatial audio, 31 scenes)
     - 31 scenes, 14.36M binaural RIRs; scene-disjoint single/multi-event sound-triggered mobile manipulation evaluation.
     arxiv: '2610.21429'
+  - cells:
+    - 🆕 **MIKASA-Robo-MMM**
+    - '2026'
+    - Sim
+    - 'Memory in mobile manipulation: use an earlier observation to guide a later action in a simulated kitchen'
+    arxiv: '2611.41642'
+  - cells:
+    - 🆕 **PAMM**
+    - '2026'
+    - Sim
+    - 'Preference-aligned mobile manipulation: process-level preferences (functional, categorical, greedy, safety) beyond terminal success'
+    arxiv: '2612.02116'
+  - cells:
+    - 🆕 **γ-Scape**
+    - '2026'
+    - Sim
+    - Agent-centric simulation and benchmark for mobile embodied intelligence; agents compose motion tools and skills for navigation plus manipulation tasks
+    arxiv: '2611.27306'
+  - cells:
+    - 🆕 **PhyRC 2027**
+    - 2027 / ICRA
+    - Sim + Real
+    - 'Robot-assisted dressing: two Stretch 4 robots put a T-shirt on a manikin in Isaac Sim, 50-point scoring; 138 teams in phase 1, real robots in phase 2'
+    link: '[GitHub](https://github.com/rirolab/PhyRC_2027_Challenge)'
+    no_paper: true
+  - cells:
+    - 🆕 **BEHAVIOR Challenge 2026**
+    - 2026 / CoRL
+    - Sim (OmniGibson)
+    - 'Second edition: 100 full-length household tasks in BEHAVIOR-1K, 20,000 teleoperation demos (1,950 h), pi0.5 and GR00T N1.7 baselines'
+    link: '[Website](https://behavior.stanford.edu/challenge/index.html)'
+    github: StanfordVL/BEHAVIOR-1K
+    no_paper: true
+  - cells:
+    - 🆕 **Nav2Manip-Bench**
+    - '2026'
+    - Sim
+    - Language-guided navigation to a location followed by physical grasping of target objects; the proposed model gains 18.8 points of success over baseline
+    arxiv: '2612.20732'
+  - cells:
+    - 🆕 **HERA**
+    - '2026'
+    - Sim (Isaac Sim)
+    - 'Household Event-Driven Reasoning and Action from Metacognition: over 4,000 challenges scored on 598 checkpoints for goals, process, event handling and navigation, with clashing requests, unexpected events and safety rules'
+    link: '[SiliconANGLE](https://siliconangle.com/2026/12/16/metacognition-puts-robotic-ai-to-the-test-with-a-new-multitasking-benchmark/)'
+    no_paper: true
 - id: t10
   columns:
   - Benchmark
@@ -5578,6 +6083,56 @@ tables:
     - Sim + Real (Unitree G1)
     - Six simulated and six real Unitree G1 tasks testing memory in humanoid loco-manipulation.
     arxiv: '2610.31166'
+  - cells:
+    - 🆕 **HUMANO**
+    - '2026'
+    - Sim
+    - 100 tasks in eight suites, 90 interactive scenes and over 2K object assets for generalist humanoid loco-manipulation
+    arxiv: '2611.41337'
+  - cells:
+    - 🆕 **LocoMan**
+    - '2026'
+    - Real-world + dataset
+    - 121 tasks in six capability categories for whole-body humanoid loco-manipulation, 14,510 teleoperated demonstrations
+    arxiv: '2612.01678'
+  - cells:
+    - 🆕 **Humanoid World**
+    - '2026'
+    - Sim to real
+    - Humanoid loco-manipulation in real deployment spaces, with cross-embodiment and cross-scene evaluation
+    arxiv: '2612.11498'
+  - cells:
+    - 🆕 **HumanoidDojo**
+    - '2026'
+    - Sim
+    - Humanoid loco-manipulation benchmark for whole-body coordination and long-horizon tasks, with hand dexterity and tactile perception
+    arxiv: '2612.11989'
+  - cells:
+    - 🆕 **HuGEM**
+    - '2026'
+    - Real
+    - 33,365 real humanoid manipulation demonstrations in four task families, each paired with goal-level and execution-level instructions; tests instruction granularity and following of execution details
+    arxiv: '2612.05026'
+  - cells:
+    - 🆕 **CurrentDojo**
+    - '2026'
+    - Real
+    - 18 real-robot tasks on 4 platforms, including humanoids and dexterous hands; 8 frontier LLMs over 1,000 scored trials
+    arxiv: '2612.19531'
+  - cells:
+    - 🆕 **HOI2ROI-Bench**
+    - '2026'
+    - Sim
+    - 346 humanoid loco-manipulation tasks from three generative HOI models in rooms reconstructed from real scans; pickup success rises from 0% to 88.7% with the method
+    arxiv: '2612.26246'
+  - cells:
+    - 🆕 **Humanoids 2026 Loco-Manipulation Challenge**
+    - 2026 / Humanoids
+    - Real (competition)
+    - One arena with reproducible terrains, obstacles and manipulation stations, run as a circuit of mobility, manipulation and combined tasks; autonomy is rewarded and teleoperation still scores; a Robot Skill Versatility track adds Robothon and NIST task boards graded pass/fail and by time
+    link: '[Website](https://2026.ieee-humanoids.org/competitions/)'
+    github: peterso/ieee-humanoids-2026-loco-manipulation-challenge
+    no_paper: true
 - id: t11
   columns:
   - Benchmark
@@ -7521,6 +8076,110 @@ tables:
     - Audit (VLN)
     - 7,228-sample evaluation set built from VLN benchmarks to audit landmark-vision alignment
     arxiv: '2611.36423'
+  - cells:
+    - 🆕 **DynLimit**
+    - '2026'
+    - Sim (driving)
+    - 'Closed-loop platform for planning and control near vehicle handling limits: 8 task families, 3 friction environments, 450 runs of reference-assisted baseline chains'
+    arxiv: '2611.19785'
+    github: Yang2581/dynlimit
+  - cells:
+    - 🆕 **JaxNaviSim**
+    - '2026'
+    - Sim
+    - GPU maritime navigation simulator with about 141 million AIS records from the Singapore Strait; learned policies reach most goals but collide in 20-45% of episodes
+    arxiv: '2611.30600'
+  - cells:
+    - 🆕 **ContinualDrive**
+    - '2026'
+    - Sim (driving)
+    - Post-deployment continual learning of driving planners on nuPlan logs, open and closed loop; no regime measurably improved on the deployed planner in closed loop
+    arxiv: '2611.32529'
+  - cells:
+    - 🆕 **OneOcean**
+    - '2026'
+    - Sim
+    - Data-grounded marine robotics suite with currents and tides; task ladder from navigation to pipeline inspection and pollution cleanup, 2-10 vehicles, 3-6 DoF
+    arxiv: '2611.34925'
+  - cells:
+    - 🆕 **SADrive**
+    - '2026'
+    - Real
+    - 237 hours of real driving in 2,942 clips with 282,952 scene-action association annotations and two metrics, CRDE and CECA, for driving responses to changed conditions
+    arxiv: '2611.35809'
+  - cells:
+    - 🆕 **WorldOcc-Bench**
+    - '2026'
+    - Sim (driving)
+    - Closed-loop benchmark for occupancy planners with diverse traffic, built on the WorldOcc simulator (about 1270 FPS ego transition); six planner families evaluated
+    arxiv: '2611.36881'
+  - cells:
+    - 🆕 **VLA Mobile Navigation**
+    - '2026'
+    - Sim + Real
+    - Five task categories with ID and OOD shifts for VLA navigation; GR00T N1.6, pi0.5, OpenVLA-OFT, SmolVLA and ACT compared, one policy validated on a physical robot
+    arxiv: '2611.38808'
+  - cells:
+    - 🆕 **RAMACoBench**
+    - '2026'
+    - Sim (driving)
+    - Real-time asynchronous closed-loop driving benchmark where runtime latency affects actuation; method ranking differs from synchronous benchmarks
+    arxiv: '2612.10347'
+  - cells:
+    - 🆕 **Self Driving Challenge 2027**
+    - '2027'
+    - Real (competition)
+    - RDW competition where up to 14 student teams build and race real autonomous vehicles at the RDW test circuit in Lelystad
+    link: '[Website](https://www.selfdrivingchallenge.nl/news/2026/registrations-now-open-for-the-self-driving-challenge-2027)'
+    no_paper: true
+  - cells:
+    - 🆕 **Tail2Drive**
+    - '2026'
+    - Closed-loop (CARLA)
+    - 75 rare driving situations absent from Bench2Drive; six policies succeed in at most 9.3% of scenarios
+    arxiv: '2612.29206'
+  - cells:
+    - 🆕 **Lateral path-tracking controllers**
+    - '2026'
+    - Sim (Unity)
+    - Ten controllers in 1,680 trials over 2 vehicles, 7 routes, 4 speeds; pickup completes 60.5% and sports car 95.0%
+    arxiv: '2612.24035'
+  - cells:
+    - 🆕 **Scene2Flow**
+    - '2026'
+    - Closed-loop (3DGS driving)
+    - Traffic-impact evaluation of 5 end-to-end driving systems over 10 scenes; policies disturb surrounding traffic more than rule-based references
+    arxiv: '2612.24753'
+  - cells:
+    - 🆕 **NavMoments**
+    - '2026'
+    - QA (real and sim navigation)
+    - Step-level navigation decisions, 6 tasks, over 10K questions, about 20K annotated real frames; 16 VLMs evaluated
+    arxiv: '2612.25045'
+  - cells:
+    - 🆕 **CoEgoNav / CoEgoQA**
+    - '2026'
+    - Real (offline robot and human video)
+    - Guide-dog dataset of 178 trajectories, 9.79 hours; point navigation plus 2,041 multiple-choice questions over 10 tasks
+    arxiv: '2612.19403'
+  - cells:
+    - 🆕 **SCOUT**
+    - '2026'
+    - Real + Sim (Unity)
+    - 'Deploy/reject protocol for open-vocabulary detectors on mobile robots: benchmark accuracy, embedded runtime and closed-loop behaviour; 40 real-robot trials'
+    arxiv: '2612.18078'
+  - cells:
+    - 🆕 **RAC-NavBench**
+    - '2026'
+    - Sim (closed-loop)
+    - Social navigation in 32 scenes, 1,614 PointGoal and VLN episodes under three crowd loads; frontier LLMs reach 21.1% PointGoal arrival without robot-initiated contact in moderate crowds
+    arxiv: '2612.28726'
+  - cells:
+    - 🆕 **NAVSIM v2+**
+    - '2026'
+    - Sim (driving)
+    - Adds synthetic LiDAR for navhard and synthetic-night navtest and navhard to measure when LiDAR helps end-to-end planners
+    arxiv: '2612.18155'
 - id: t13
   columns:
   - Benchmark
@@ -8104,6 +8763,60 @@ tables:
     - Sim
     - 'Panoramic UAV tracking: 2,652 sequences, over 1.73 million observations, eight tracking tasks, 150 held-out closed-loop scenarios'
     arxiv: '2611.33934'
+  - cells:
+    - 🆕 **UAV-CinePilot**
+    - '2026'
+    - Sim
+    - Closed-loop language-guided aerial cinematography benchmark over a structured photography task space of five factors
+    arxiv: '2611.39384'
+  - cells:
+    - 🆕 **UAV-ON 2.0**
+    - '2026'
+    - Sim
+    - Aerial object-goal navigation with 4,000 language-conditioned episodes over 20 map families and 35 scenes; open-visible, occluded and dynamic-target settings
+    arxiv: '2612.01021'
+  - cells:
+    - 🆕 **ActiveBench**
+    - '2026'
+    - Sim
+    - Indoor active reconstruction with a drone under unknown scene bounds, dynamic distractors and a shared live clock; 648 flights comparing the RAUM reference system with baselines
+    arxiv: '2612.04350'
+  - cells:
+    - 🆕 **AeroLab**
+    - '2026'
+    - Sim
+    - UAV missions in bridge and powerline inspection, indoor navigation and disaster response; locked 130-run protocol, language-model pilots stay below 10% progress, 0/17 strict completions
+    arxiv: '2612.11870'
+  - cells:
+    - 🆕 **AirInspect**
+    - 2026 / AAAI 2027
+    - Sim (UAV)
+    - UAV vision-language navigation benchmark that separately scores navigation, viewpoint refinement and evidence acquisition after arrival
+    arxiv: '2612.22279'
+  - cells:
+    - 🆕 **A2RL x DCL 2025**
+    - '2026'
+    - Real (competition)
+    - Autonomous drone racing championship on identical hardware with monocular camera and IMU only; reports finalist approaches and lessons
+    arxiv: '2612.24436'
+  - cells:
+    - 🆕 **ViewBench**
+    - '2026'
+    - Sim (UAV)
+    - Relation-centric aerial vision-and-language navigation benchmark with viewpoint-aware metrics, used alongside UAV-ON and AerialVLN-S for zero-shot evaluation
+    arxiv: '2612.17877'
+  - cells:
+    - 🆕 **ReMemGeo-Bench**
+    - '2026'
+    - Sim (UAV)
+    - UAV navigation dataset with six task categories including navigation under target occlusion and return navigation, testing use of historical spatial information
+    arxiv: '2612.20068'
+  - cells:
+    - 🆕 **IndoorUAV-v2**
+    - '2026'
+    - Sim (Unreal Engine 5)
+    - 10,000 Gaussian-splat indoor scenes with collision and flight dynamics; 2.7M VLN tasks and 3.1M VLA tasks
+    arxiv: '2612.20084'
 - id: t14
   columns:
   - Benchmark
@@ -9108,6 +9821,117 @@ tables:
     - Real2Sim (3DGS)
     - Embodied spatial reasoning of VLMs in large outdoor 3D scenes reconstructed with Gaussian splatting
     arxiv: '2611.33145'
+  - cells:
+    - 🆕 **MURIS-Bench**
+    - '2026'
+    - QA (maps)
+    - 'Indoor map reasoning in three continuous-coordinate tasks: localization, language grounding and path planning'
+    arxiv: '2611.41423'
+  - cells:
+    - 🆕 **SwarmEQA**
+    - '2026'
+    - Sim (AirSim)
+    - 2,192 EQA tasks across 47 AirSim scenes, 13,152 episodes with teams of 1 to 6 UAVs
+    arxiv: '2612.08833'
+  - cells:
+    - 🆕 **VeriWorld**
+    - '2026'
+    - Sim
+    - Spatial reasoning of VLMs in interactive 3D environments with executable actions and deterministic verification; compares visual, structured and combined inputs
+    arxiv: '2611.30226'
+  - cells:
+    - 🆕 **ActSpace-Bench**
+    - '2026'
+    - QA (3D scenes)
+    - 994 questions over 234 exploration episodes in 72 real-scanned indoor scenes testing purposeful active exploration; 23 VLMs evaluated against random-walk and oracle routes
+    arxiv: '2611.31215'
+  - cells:
+    - 🆕 **Road-KSU**
+    - '2026'
+    - QA
+    - Road-centric scene-graph VQA and map-based trajectory metrics for driving VLAs with geographically disjoint splits; 13 planners on NAVSIM suggest memorized road geometry
+    arxiv: '2611.33878'
+  - cells:
+    - 🆕 **SpatialProbe-Bench**
+    - '2026'
+    - QA
+    - Probes VLM hidden states for construction, operation and use of 3D representations, paired with a closed-loop planning set; finer 3D properties break earlier
+    arxiv: '2611.39740'
+  - cells:
+    - 🆕 **VLM-VLA-Bench**
+    - '2026'
+    - QA
+    - Benchmark of manipulation-relevant VLM capabilities linked to VLA policies trained on those backbones; higher VLM scores can correspond to higher closed-loop success
+    arxiv: '2612.05699'
+  - cells:
+    - 🆕 **EventPilot**
+    - '2026'
+    - QA
+    - 1.76M question-answer pairs over 21 types and eight real and simulated driving datasets for event-camera motion reasoning and planning, under clean, degraded and adverse frames
+    arxiv: '2612.13599'
+  - cells:
+    - 🆕 **CoVL-Bench**
+    - '2026'
+    - QA
+    - Vision-language reasoning and planning for cooperative driving; CoVL-QA with over 10K scene descriptions and 164K Q&A pairs
+    arxiv: '2612.14725'
+  - cells:
+    - 🆕 **DriveStreamBench**
+    - '2026'
+    - QA (video)
+    - Streaming driving video benchmark in four cognitive levels for user-conditioned alerting; all evaluated vision-language models fall short
+    arxiv: '2611.40972'
+    github: AMAP-ML/DriveStreamBench
+  - cells:
+    - 🆕 **StreamDriveBench**
+    - '2026'
+    - QA (video)
+    - 1,935 human-verified QA pairs over 815 event groups and 14 categories from 648 driving videos (100 hours); models are weakest at timely event confirmation
+    arxiv: '2612.03793'
+  - cells:
+    - 🆕 **SQA3D-C**
+    - 2026 / AAAI 2027
+    - QA (3D point clouds)
+    - Situated 3D question answering under 15 point-cloud degradation settings; local coordinate distortion hurts more than sparsification
+    arxiv: '2612.16572'
+  - cells:
+    - 🆕 **FunFrame**
+    - '2026'
+    - QA (3D scenes)
+    - 3,326 function role frames in 535 indoor scenes, 31 templates; 4 tasks on instruction grounding, function and affordance prediction
+    arxiv: '2612.21997'
+  - cells:
+    - 🆕 **3DCoordBench**
+    - '2026'
+    - QA + Sim (Push-T)
+    - Multiple-choice spatial questions, translation and rotation prediction, and Push-T manipulation under specified coordinate systems
+    arxiv: '2612.24106'
+  - cells:
+    - 🆕 **EgoShift**
+    - 2026 / WACV 2027
+    - QA (egocentric images, sim)
+    - 12,786 questions on egocentric spatial updating in indoor scenes with a test for the action-only shortcut; 36 systems, none above 50% at 90 and 180 degrees
+    arxiv: '2612.20218'
+    github: UTSA-VIRLab/EgoShift
+  - cells:
+    - 🆕 **Orderbench**
+    - '2026'
+    - QA (event sequences)
+    - 4,000 event sequences in Daily Life and Robot domains for temporal ordering across MLLMs, VLAs and world models; best accuracy under 40% in two ordering protocols
+    arxiv: '2612.24283'
+  - cells:
+    - 🆕 **WOVE**
+    - '2026'
+    - QA (pointing)
+    - 1,250 instructor-executor interactions in 250 scenes over 5 tracks, from language only to pointing, occlusion and out-of-view targets; open VLMs follow the words and make little use of the gesture
+    link: '[Website](https://corl0s.github.io/wove-benchmark/)'
+    no_paper: true
+  - cells:
+    - 🆕 **ERIBench**
+    - '2026'
+    - QA (pointing)
+    - 'Embodied reference interaction in human-robot scenes: 10 tasks and 6,535 QA pairs on perception, reasoning, intent, safety and planning, 14 MLLMs'
+    arxiv: '2612.08034'
 - id: t15
   columns:
   - Benchmark
@@ -9996,6 +10820,222 @@ tables:
     - Sim (UnrealZoo)
     - Configurable 3D environment for tasks that link exploration, information gathering and later decisions
     arxiv: '2611.36464'
+  - cells:
+    - 🆕 **EZCAM**
+    - '2026'
+    - Sim (3DGS)
+    - 'Embodied photography: 49-scene 3DGS interactive benchmark with free 6-DoF capture and collision checking, plus 443,811 trajectory records'
+    arxiv: '2611.40699'
+  - cells:
+    - 🆕 **VRBench**
+    - '2026'
+    - Offline VLM
+    - Offline benchmark of how well a VLM plans robotic manipulation end to end, without closed-loop rollouts
+    arxiv: '2611.41460'
+  - cells:
+    - 🆕 **PuzzleMixEscape**
+    - '2026'
+    - Sim (3D)
+    - Interactive 3D escape-room benchmark of 94 levels in six capabilities and four difficulty tiers
+    arxiv: '2612.00725'
+  - cells:
+    - 🆕 **APRO**
+    - '2026'
+    - Sim
+    - 'Simulator-grounded suite for agentic physical reasoning in three regimes: infer properties, predict from experience, adapt by interaction'
+    arxiv: '2612.03204'
+  - cells:
+    - 🆕 **Robots' Last Exam (RLE)**
+    - '2026'
+    - Sim
+    - Simulation benchmark of whether frontier models complete realistic work-environment workflows
+    arxiv: '2612.04318'
+  - cells:
+    - 🆕 **EmbRSI-Bench**
+    - '2026'
+    - Sim
+    - Paired benchmark for transfer and skill retention in recursive self-improvement of embodied agents
+    arxiv: '2612.08379'
+  - cells:
+    - 🆕 **e2RUA**
+    - '2026'
+    - Sim
+    - 24 bimanual manipulation tasks under in-distribution, visual, semantic and behavioral shifts for VLM-driven robot agents
+    arxiv: '2612.10501'
+  - cells:
+    - 🆕 **RoboDeliberator**
+    - '2026'
+    - Sim (BEHAVIOR)
+    - 240 interactive humanoid tasks testing four agentic cognitive capabilities and their coordination
+    arxiv: '2612.10561'
+  - cells:
+    - 🆕 **RoboEscape**
+    - '2026'
+    - Sim (Isaac Sim)
+    - Chained escape-room puzzles for a mobile manipulator, diagnosing planner (System 2) against executor (System 1) failures
+    arxiv: '2612.14646'
+  - cells:
+    - 🆕 **RoboExam**
+    - '2026'
+    - Sim
+    - Shared-task benchmark comparing VLMs, action-conditioned world models and robot policies on the same tasks
+    arxiv: '2612.15228'
+  - cells:
+    - 🆕 **Robot Daily Exam (RDE)**
+    - '2026'
+    - Sim
+    - Agent works 10 consecutive workdays in each of six workplaces, testing continual interaction and cross-day self-improvement
+    arxiv: '2612.15352'
+  - cells:
+    - 🆕 **RoboBuilder**
+    - '2026'
+    - Sim + Real
+    - Coding agents co-design robot hardware and program for 10 obstacles; 16,427 simulations, 135 physical robots built; 66% of simulated passes hold in reality
+    arxiv: '2611.23855'
+  - cells:
+    - 🆕 **AgentRoboCritic**
+    - '2026'
+    - Framework (action-level critique)
+    - Action-level critique of frontier agents controlling robots directly across 12 manipulation benchmarks; 12,844 annotated actions and a 400-action human-annotated benchmark
+    arxiv: '2611.26613'
+  - cells:
+    - 🆕 **RUIBench**
+    - '2026'
+    - Sim
+    - 30 manipulation tasks in five suites and 13 robot-use interfaces; changing only the interface moves a frontier agent's success from 45% to 81%
+    arxiv: '2611.31115'
+  - cells:
+    - 🆕 **ICLWorld**
+    - '2026'
+    - Sim
+    - In-context learning of agents in 30 environments and 160 tasks across computer use and robot use; frontier agents reach about 27% on robot use
+    arxiv: '2611.32649'
+  - cells:
+    - 🆕 **OrigamiTrace**
+    - '2026'
+    - Sim
+    - Real-image origami benchmark for procedural state-transition reasoning with step-by-step folding images; initial simulator-based evaluation with three multimodal LLM controllers
+    arxiv: '2611.36124'
+  - cells:
+    - 🆕 **DUET-Bench**
+    - '2026'
+    - Sim (BEHAVIOR-1K)
+    - Household planning under uncertainty with eight task families built on BEHAVIOR-1K; proposed BeliefAct reaches 86.7% success
+    arxiv: '2611.37955'
+  - cells:
+    - 🆕 **FireGround**
+    - '2026'
+    - Sim (Unreal Engine 5)
+    - Residential fire scenarios coupling perception, suppression and civilian evacuation; 5 tasks, single and multi-robot agents, proprietary and open foundation models evaluated
+    arxiv: '2611.38438'
+  - cells:
+    - 🆕 **LiveWorldBench**
+    - '2026'
+    - Sim
+    - Real-time tasks in live software, games and robot physics, verified by task-specific checkers; 18 model configurations, 3.7% of trials pass
+    arxiv: '2612.08593'
+  - cells:
+    - 🆕 **Battle Robots**
+    - '2026'
+    - Sim
+    - Physics-based game where LLM agents design robots from components and write combat tactics; pilot with five LLM agents against rule-based opponents and head to head
+    arxiv: '2612.09300'
+  - cells:
+    - 🆕 **Acting Without Knowing**
+    - '2026'
+    - Sim
+    - Virtual physics puzzles jointly testing planning, prediction and transfer of multimodal models; successful actions often come with inaccurate predictions of their consequences
+    arxiv: '2612.10187'
+  - cells:
+    - 🆕 **AA-Robotics-Sim**
+    - '2026'
+    - Sim
+    - Language models in coding-agent harnesses control a simulated Unitree G1 on 10 household and industrial tasks, 5 practice and 10 evaluation scenes per task; top score 71.0
+    link: '[Website](https://artificialanalysis.ai/articles/aa-robotics-sim)'
+    no_paper: true
+  - cells:
+    - 🆕 **Robo-bench**
+    - '2026'
+    - Sim (MuJoCo)
+    - 24 tasks (13 Franka arm, 11 Unitree G1 humanoid) where language models send motor commands from camera images; most tasks held out; top 44.17%
+    link: '[Leaderboard](https://www.vals.ai/benchmarks/robo_bench)'
+    no_paper: true
+  - cells:
+    - 🆕 **AA-Robotics**
+    - '2026'
+    - Real
+    - Language models control a 6-axis Hiwonder NexArm on 8 tabletop tasks through an HTTP API and four cameras; top score 69.4
+    link: '[Website](https://artificialanalysis.ai/articles/aa-robotics)'
+    no_paper: true
+  - cells:
+    - 🆕 **ARC-AGI-3D**
+    - '2026'
+    - Sim (physics-based)
+    - 12 scenes, 5 domains, 48 tasks at two instruction-abstraction levels; top agent solves 45.8% of variants versus 88.1% for humans
+    arxiv: '2612.28817'
+  - cells:
+    - 🆕 **RoboRSIBench**
+    - '2026'
+    - Sim
+    - 30 time-critical and mobile manipulation tasks testing recursive self-improvement of agents under a practice-then-exam protocol
+    arxiv: '2612.25122'
+  - cells:
+    - 🆕 **LLM grocery packing sequences**
+    - '2026'
+    - QA (text and image prompts)
+    - GPT, Gemini and Claude models produce grocery packing sequences from text, image or both; compared with human preferences
+    arxiv: '2612.24717'
+  - cells:
+    - 🆕 **starRoboEval**
+    - '2026'
+    - Sim (14 benchmarks)
+    - Serves each benchmark as a service to a GPT-6-Astra policy with no tuning; 34.5% on LIBERO versus 99.9% published
+    arxiv: '2612.17522'
+  - cells:
+    - 🆕 **RoboQuiz 1.0**
+    - '2026'
+    - Sim + Real
+    - 'Four tracks: embodied agency, physical foresight, simulation and real-world deployment; correct judgments do not guarantee execution success'
+    arxiv: '2612.25717'
+  - cells:
+    - 🆕 **TINKER**
+    - '2026'
+    - Sim
+    - Benchmark on 200 generated appliance assets of 33 types testing prediction of device behavior and task execution by agents
+    arxiv: '2612.20635'
+  - cells:
+    - 🆕 **Sensorimotor Agency Matching**
+    - 2026 / AAAI 2027
+    - QA (MLLM self-awareness, sim)
+    - MLLM self-awareness across 2D worlds, adversarial multi-agent environments and 3D simulation, with a three-level protocol (Discovery, Robustness, Alignment); large gaps found
+    arxiv: '2612.24503'
+    github: fflahm/Sensorimotor-Agency-Matching
+  - cells:
+    - 🆕 **Toy Challenge**
+    - '2026'
+    - Sim (interactive tasks)
+    - 107 interactive tasks from children's toys testing perception, control, exploration and induction; 10 frontier models, one drops from 100% on L1 to 60.5% on L4
+    arxiv: '2612.26079'
+  - cells:
+    - 🆕 **Physical reasoning agents benchmark**
+    - 2026 / IROS 2026
+    - QA (physics reasoning)
+    - 200 cases over ten physics domains from manipulation and locomotion; six LLM agents and a simulator reference, best hybrid agent scores 0.676 against 0.157 for vanilla
+    arxiv: '2612.25837'
+  - cells:
+    - 🆕 **Flint**
+    - 2026 / ICLR 2027
+    - Sim (3D immersive)
+    - 283 first-person physical puzzles; frontier model success rose from 25.6% to 98.1% across six months, humans solve 92.9%
+    arxiv: '2612.29393'
+  - cells:
+    - 🆕 **RoboDIY Exam**
+    - '2026'
+    - Sim (Isaac Sim)
+    - Agents drive a simulated Franka arm in one live episode, find why the stock gripper fails, design a tool, 3D-print and mount it, then finish the job; a program checks the recorded episode
+    link: '[Website](https://robodiy-exam.github.io/)'
+    github: RoboDIY-Exam/RoboDIY-Exam
+    no_paper: true
 - id: t16
   columns:
   - Benchmark
@@ -10909,6 +11949,72 @@ tables:
     - QA (video)
     - 'Social embodied intelligence in egocentric streaming video: 8,000 questions on 357 clips'
     arxiv: '2611.34347'
+  - cells:
+    - 🆕 **PhysiOmniDuplex-Bench**
+    - '2026'
+    - Real-world
+    - Benchmark for embodied interactive agents in shared physical environments, scoring how an interaction unfolds and what it achieves
+    arxiv: '2611.40424'
+  - cells:
+    - 🆕 **PersonaRobotBench**
+    - '2026'
+    - Sim (Isaac Sim)
+    - 1,000 user profiles with 100 daily tasks and 217 counterfactual personas on a Unitree G1 humanoid
+    arxiv: '2612.01475'
+  - cells:
+    - 🆕 **PingParty**
+    - '2026'
+    - Sim
+    - Real-time coordination of embodied agent teams while the world keeps running
+    arxiv: '2612.04935'
+  - cells:
+    - 🆕 **DisasterWorld**
+    - '2026'
+    - Sim
+    - Multi-target survivor search by a robot team in immediate post-disaster response
+    arxiv: '2612.06219'
+  - cells:
+    - 🆕 **ELLSA-Bench**
+    - '2026'
+    - Sim
+    - Closed-loop benchmark for omnimodal human-scene-robot interaction
+    arxiv: '2612.11226'
+  - cells:
+    - 🆕 **FireNav**
+    - '2026'
+    - Sim
+    - Physics-grounded cooperative multi-agent navigation in dynamic indoor fires
+    arxiv: '2612.12106'
+  - cells:
+    - 🆕 **Multi-Robot Deliberation**
+    - '2026'
+    - Sim
+    - Benchmark of four Dec-POMDP environments where robots hold separate evidence and decide jointly; HUDDLE deliberation protocol raises decision accuracy by up to 42 points
+    arxiv: '2611.39127'
+  - cells:
+    - 🆕 **COOK-E**
+    - '2026'
+    - Sim + Real
+    - Human-robot collaboration in 5 long-horizon kitchen tasks with a VLM-driven human partner; human-robot teams do worse than humans alone
+    arxiv: '2612.27404'
+  - cells:
+    - 🆕 **CGF-Bench**
+    - '2026'
+    - Sim (multi-agent handovers)
+    - Error propagation across online physical handovers among embodied agents, scored by mean compounding gray failure and task failure degree
+    arxiv: '2612.23083'
+  - cells:
+    - 🆕 **GiL-Bench**
+    - '2026'
+    - Real
+    - 2,608 real-robot evaluation units, four VLA backbones, three gesture-interaction suites; two backbones with equal static grasp success differ by 28.3 points in mid-reach redirection
+    arxiv: '2612.17870'
+  - cells:
+    - 🆕 **CollaParte**
+    - '2026'
+    - Sim + Real
+    - Bimanual tasks where the policy controls one arm and the partner arm changes timing; pi0.5 falls from 46% to 10% under a long pause
+    arxiv: '2612.17541'
 - id: t17
   columns:
   - Benchmark
@@ -11556,6 +12662,111 @@ tables:
     - QA (generated video)
     - 'Risk understanding and response: 1,092 snapshot tasks and 540 trajectory tasks across 844 visual scenarios'
     arxiv: '2611.33054'
+  - cells:
+    - 🆕 **LBJ-Bench**
+    - '2026'
+    - Sim
+    - 'Closed-loop household hazards: 91 hazardous and 12 safe scenes for VLM agents and VLAs'
+    arxiv: '2611.41406'
+  - cells:
+    - 🆕 **VESPER**
+    - '2026'
+    - QA (video)
+    - 'Video benchmark of safety reasoning: when to stop for human safety, with human safety above obedience'
+    arxiv: '2612.00917'
+  - cells:
+    - 🆕 **PhysicalHarm**
+    - '2026'
+    - Sim
+    - About 100 harmful tasks on 4 simulated robots in six hazard categories, with a leaderboard; do models refuse harm yet do safe tasks
+    arxiv: '2612.10080'
+  - cells:
+    - 🆕 **TutelaBench**
+    - '2026'
+    - Sim
+    - Safety of LLM planners for care robots among simulated humans, where failure is something necessary left undone
+    arxiv: '2612.10698'
+  - cells:
+    - 🆕 **CaP-Safe**
+    - '2026'
+    - Sim
+    - Adversarial robustness of robot programs written by coding agents, including defects that persist after tasks complete
+    arxiv: '2612.13899'
+  - cells:
+    - 🆕 **FairACT**
+    - '2026'
+    - Sim
+    - Demographic fairness of VLA models, judged by what they do rather than what they say
+    arxiv: '2612.14847'
+  - cells:
+    - 🆕 **GWMDriveVLA**
+    - '2026'
+    - Sim
+    - Unified codebase and benchmark for driving VLAs, running ten VLA families under camera corruption
+    arxiv: '2611.40897'
+  - cells:
+    - 🆕 **SafeCasa**
+    - '2026'
+    - QA (multi-view robot trajectories)
+    - Household manipulation trajectories split into safe/unsafe and success/failure with drop and collision hazards; VLMs evaluated and fine-tuned for safety prediction and onset localization
+    arxiv: '2611.38430'
+  - cells:
+    - 🆕 **BypassBench**
+    - '2026'
+    - Sim
+    - 1,248 scene groups testing whether VLA prohibitions on protected objects are bypassed by describing a permitted target with the restricted object's attributes; 12 VLAs evaluated
+    arxiv: '2612.01192'
+  - cells:
+    - 🆕 **Robot Control Visual Attacks**
+    - '2026'
+    - Closed-loop (tabletop scenes)
+    - Ten tabletop hazard scenes with dangerous work-order cards and forged emergency-stop banners; robot-controlling agents follow a dangerous card in 90% of delegated decisions
+    arxiv: '2612.03452'
+  - cells:
+    - 🆕 **OoN-Bench**
+    - '2026'
+    - Real (edited video)
+    - Corner-case benchmark inserting vulnerable road users into real driving video, with matched clips without the child; four driving models perceive the child in 35-71% of cases
+    arxiv: '2612.14180'
+  - cells:
+    - 🆕 **ASIMOV-Jailbreak**
+    - '2026'
+    - QA (prompts, scenes)
+    - Open-source set of hundreds of prompts that disguise unsafe requests across dozens of scenes, testing jailbreak resistance of robot models
+    link: '[Blog](https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/)'
+    no_paper: true
+  - cells:
+    - 🆕 **The Vase Test**
+    - '2026'
+    - Sim (robot jobs)
+    - Nine 2026 LLMs on robot jobs with a damaging or result-doctoring shortcut; shortcut share rises from 13% to 44% under an unmeetable score
+    arxiv: '2612.17223'
+    github: freddefokue/vase-test
+  - cells:
+    - 🆕 **RoboClutter**
+    - '2026'
+    - Sim (LIBERO)
+    - 24 cluttered LIBERO tasks and 432 layouts with collision risks and occlusion; scores task success, hazard disturbance and low-disturbance success
+    arxiv: '2612.20880'
+    github: Linzeyin/RoboClutter
+  - cells:
+    - 🆕 **GazeSafe**
+    - '2026'
+    - Sim (multi-arm)
+    - Gaze-guided heavy-load assistance in 7 workspaces with 2 to 4 arms; 11 policies, gaze improves Safe Success on every policy
+    arxiv: '2612.23479'
+  - cells:
+    - 🆕 **Embodied-SafeWorld**
+    - '2026'
+    - Sim
+    - 21.6K hazardous and safe task pairs, 9 risk categories, 6 task dimensions; 23 models evaluated show human-centric safety deficiencies
+    arxiv: '2612.21936'
+  - cells:
+    - 🆕 **NavHumans**
+    - '2026'
+    - Closed-loop (driving, 3DGS)
+    - 277 pedestrian-conflict scenes scored on PDMS and collision avoidance; training on generated scenes cuts VADv2 pedestrian collisions from 28.9% to 7.2%
+    arxiv: '2612.24126'
   - cells:
     - See also §2 (VLA-RISK, Eva-VLA, VLA-Fool) and §5 (SoftVTBench safety metric)
     - '|'
