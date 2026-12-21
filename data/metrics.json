@@ -329,15 +329,24 @@
     "arXiv:2611.13160": "sereact/lerobot_knn",
     "arXiv:2611.14115": "zhuqinfeng1999/LEASH",
     "arXiv:2611.14953": "zytx121/RSLiveBench-UAV",
+    "arXiv:2611.19979": "Vedant2604/so101-cost-aware-scheduler",
     "arXiv:2611.21099": "showlab/ForceHarness",
     "arXiv:2611.22138": "changxuanfan/RoboTeam",
     "arXiv:2611.22275": "heaveho-humanoid/Heave-Ho",
+    "arXiv:2611.23855": "ghadinehme/RoboBuilder",
     "arXiv:2611.25927": "DeepCybo-PhysAI/Fast-JEPA",
     "arXiv:2611.26444": "Mind2Act/Mind2Act_World",
+    "arXiv:2611.26613": "cxcscmu/AgentRoboCritic",
     "arXiv:2611.26745": "PKU-VaLuE-Lab/MomentMem",
     "arXiv:2611.27166": "NJU-R-L-Group-Embodied-Lab/Mem-X",
+    "arXiv:2611.29275": "hhjj233/DriveOddsBench",
+    "arXiv:2611.30226": "VITA-Group/VeriWorld",
     "arXiv:2611.30637": "Damin3927/SWEEP-Bench",
+    "arXiv:2611.30813": "KolaKivy/HIVE-Bench",
     "arXiv:2611.30989": "xyangzhou/WorldLeague",
+    "arXiv:2611.31115": "showlab/RUIBench",
+    "arXiv:2611.32529": "continualdrive/benchmark",
+    "arXiv:2611.32649": "ICLWorld/ICLWorld",
     "arXiv:2611.33143": "rxjfighting/ROAM-Bench",
     "arXiv:2611.33145": "dyfcalid/Lost-on-Campus",
     "arXiv:2611.33769": "yujieyan81/failpoint-x",
@@ -345,6 +354,30 @@
     "arXiv:2611.34328": "ludo-robotics-ai/ludius-bench",
     "arXiv:2611.34347": "AIRIS-bench/AIRIS",
     "arXiv:2611.36464": "NJU-LINK/EmbodiedExploreGym",
+    "arXiv:2611.39127": "umass-aisec/Huddle",
+    "arXiv:2611.40699": "SHAILAB-IPEC/EZCAM",
+    "arXiv:2611.40897": "GWM-Drive-Research/GWMDriveVLA",
+    "arXiv:2611.41406": "TrustAIRLab/LBJ-Bench",
+    "arXiv:2611.41757": "alibaba-damo-academy/WorldOlympiad",
+    "arXiv:2612.00725": "r1234chen/PuzzleMixEscape",
+    "arXiv:2612.02012": "FudanCVL/RoboEscape",
+    "arXiv:2612.04362": "MirroS-Lab/EmbodiVerse",
+    "arXiv:2612.05396": "meituan-longcat/WBench-Long",
+    "arXiv:2612.08034": "HuayuGu/ERIBench",
+    "arXiv:2612.08593": "agentfrontier-ai/LiveWorldBench",
+    "arXiv:2612.08887": "MYMY-young/DemoShift-Bench",
+    "arXiv:2612.10501": "roboquiz/roboquiz",
+    "arXiv:2612.13258": "MassLab-SII/WorldAAKit",
+    "arXiv:2612.13599": "DylanOrange/EventPilot",
+    "arXiv:2612.13613": "DufreWu/VLA_HIL",
+    "arXiv:2612.14847": "emb-ai/FairACT",
+    "arXiv:2612.15352": "tapeo-ai/robot-daily-exam",
+    "arXiv:2612.17541": "worv-ai/collaparte",
+    "arXiv:2612.26079": "bijiaxihh/Toy-Challenge",
+    "arXiv:2612.27404": "worv-ai/COOK-E",
+    "arXiv:2612.28726": "SII-ESILab/RAC-Nav",
+    "arXiv:2612.28817": "Tulirous/ARC-AGI-3D",
+    "arXiv:2612.29393": "apple-aiml-research/ml-flint",
     "title:BEDD: The MineRL BASALT Evaluation and Demonstrations Dataset for Training and Benchmarking Agents that Solve Fuzzy Tasks": "minerllabs/basalt-benchmark",
     "title:Genie Sim": "AgibotTech/genie_sim",
     "title:GigaWorld-1": "open-gigaai/giga-world-1",
@@ -12098,6 +12131,14 @@
       "title": "HospitalBench: Diagnosing Where and Why Embodied Agents Fail on Long Hospital Task Chains",
       "url": "https://www.semanticscholar.org/paper/6e5cbdd7a10155d2cba9d9213bf18d80af8cf55c"
     },
+    "arXiv:2611.19785": {
+      "arxiv": "2611.19785",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "DynLimit: A Simulation Benchmark for Dynamics-Critical Planning and Control",
+      "url": "https://openalex.org/W7235485653"
+    },
     "arXiv:2611.19822": {
       "arxiv": "2611.19822",
       "checked": "2026-12-21",
@@ -12105,6 +12146,22 @@
       "source": "semanticscholar",
       "title": "The Flip Test: Video World Models Fail to Learn the World State",
       "url": "https://www.semanticscholar.org/paper/7238f5cd87bf3db8a74d2a3dab8c917a7a3f3ec0"
+    },
+    "arXiv:2611.19979": {
+      "arxiv": "2611.19979",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "Practice Is Not Free: Measuring the Embodied Cost of Reset-Free Robot Practice",
+      "url": "https://openalex.org/W7235667941"
+    },
+    "arXiv:2611.20741": {
+      "arxiv": "2611.20741",
+      "checked": "2026-12-21",
+      "citations": 2,
+      "source": "openalex",
+      "title": "Robotic Reward Models in the Foundation-Model Era",
+      "url": "https://openalex.org/W7235716273"
     },
     "arXiv:2611.20792": {
       "arxiv": "2611.20792",
@@ -12186,6 +12243,14 @@
       "title": "PAIR: Bringing Household Robots into the Smart Home",
       "url": "https://www.semanticscholar.org/paper/3da67317fe678829fb8385ac6edb5f3005641267"
     },
+    "arXiv:2611.23855": {
+      "arxiv": "2611.23855",
+      "checked": "2026-12-21",
+      "citations": 5,
+      "source": "openalex",
+      "title": "RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop",
+      "url": "https://openalex.org/W7236745911"
+    },
     "arXiv:2611.24100": {
       "arxiv": "2611.24100",
       "checked": "2026-12-21",
@@ -12266,6 +12331,14 @@
       "title": "PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity",
       "url": "https://www.semanticscholar.org/paper/a0a9ff49f9acf61a6b98da7add757522ec64bdf8"
     },
+    "arXiv:2611.26613": {
+      "arxiv": "2611.26613",
+      "checked": "2026-12-21",
+      "citations": 4,
+      "source": "openalex",
+      "title": "AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control",
+      "url": "https://openalex.org/W7237189845"
+    },
     "arXiv:2611.26745": {
       "arxiv": "2611.26745",
       "checked": "2026-12-21",
@@ -12322,6 +12395,14 @@
       "title": "ManipScope: A Diagnostic Benchmark for Instruction Following and Generalization in Robotic Manipulation",
       "url": "https://www.semanticscholar.org/paper/d6a947f861001cb7fd27197e6da80fe5028aa9ce"
     },
+    "arXiv:2611.27306": {
+      "arxiv": "2611.27306",
+      "checked": "2026-12-21",
+      "citations": 2,
+      "source": "openalex",
+      "title": "$γ$-Scape: An Agent-Centric World for Mobile Embodied Intelligence",
+      "url": "https://openalex.org/W7238803545"
+    },
     "arXiv:2611.27467": {
       "arxiv": "2611.27467",
       "checked": "2026-12-21",
@@ -12329,6 +12410,30 @@
       "source": "semanticscholar",
       "title": "ROSWORLD: When Digital Task Competence Meets Physical Execution",
       "url": "https://www.semanticscholar.org/paper/421293dccabd3e9ceecfc9ad1404aa1666542cad"
+    },
+    "arXiv:2611.28411": {
+      "arxiv": "2611.28411",
+      "checked": "2026-12-21",
+      "citations": 2,
+      "source": "openalex",
+      "title": "ScaleEvals: Scaling Generalist Policy Evaluation through Reset-Free Autonomous Play",
+      "url": "https://openalex.org/W7239417218"
+    },
+    "arXiv:2611.28867": {
+      "arxiv": "2611.28867",
+      "checked": "2026-12-21",
+      "citations": 2,
+      "source": "openalex",
+      "title": "LIBERO-MOR: A Multimodal Robustness Benchmark Across the Vision-Language-Action Pipeline",
+      "url": "https://openalex.org/W7239370013"
+    },
+    "arXiv:2611.29275": {
+      "arxiv": "2611.29275",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "openalex",
+      "title": "DriveOddsBench: Are Driving Video World Models Aligned with Real-World Odds?",
+      "url": "https://openalex.org/W7239415424"
     },
     "arXiv:2611.29558": {
       "arxiv": "2611.29558",
@@ -12346,6 +12451,22 @@
       "title": "RoboLiveMem: Is Robot Memory Solved When the World Does Not Wait?",
       "url": "https://www.semanticscholar.org/paper/db200e10cc2715594d21a953720c69413cb27bd9"
     },
+    "arXiv:2611.30120": {
+      "arxiv": "2611.30120",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "AxE: Benchmarking Agent-Environment Generalization of Video World Models via Grounded Events",
+      "url": "https://openalex.org/W7239370837"
+    },
+    "arXiv:2611.30226": {
+      "arxiv": "2611.30226",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "VeriWorld: A Verifiable Visual SWE-Bench for Spatial Reasoning in 3D Environments",
+      "url": "https://openalex.org/W7239398932"
+    },
     "arXiv:2611.30555": {
       "arxiv": "2611.30555",
       "checked": "2026-12-21",
@@ -12354,6 +12475,14 @@
       "title": "RoboInF: A Benchmark for Instruction Fidelity in Robotic Manipulation",
       "url": "https://www.semanticscholar.org/paper/19fa4810e8845b9606dda66322cb92fdc552fe66"
     },
+    "arXiv:2611.30600": {
+      "arxiv": "2611.30600",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "JaxNaviSim: A GPU-Accelerated, Data-Driven Simulator and Learning Benchmark for Maritime Navigation",
+      "url": "https://openalex.org/W7239365826"
+    },
     "arXiv:2611.30637": {
       "arxiv": "2611.30637",
       "checked": "2026-12-21",
@@ -12361,6 +12490,14 @@
       "source": "semanticscholar",
       "title": "SWEEP-Bench: Do Embodied Policies Act on the Speed They See?",
       "url": "https://www.semanticscholar.org/paper/dbfeea4cfbe83eff0152860ed10307b204befcae"
+    },
+    "arXiv:2611.30813": {
+      "arxiv": "2611.30813",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "HIVE-Bench: Evaluating Patch-Level Visual Representations for Egocentric Robot Manipulation",
+      "url": "https://openalex.org/W7239375136"
     },
     "arXiv:2611.30957": {
       "arxiv": "2611.30957",
@@ -12385,6 +12522,22 @@
       "source": "semanticscholar",
       "title": "RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments",
       "url": "https://www.semanticscholar.org/paper/47d3a0fcd69b7aac416b0cd44e403778ba0e0a85"
+    },
+    "arXiv:2611.31115": {
+      "arxiv": "2611.31115",
+      "checked": "2026-12-21",
+      "citations": 2,
+      "source": "openalex",
+      "title": "RUIBench: What Makes a Good Robot-Use Interface?",
+      "url": "https://openalex.org/W7239422842"
+    },
+    "arXiv:2611.31215": {
+      "arxiv": "2611.31215",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "Seeking in Space: Benchmarking Purposeful Active Exploration of Vision-Language Models for Spatial Reasoning",
+      "url": "https://openalex.org/W7239369506"
     },
     "arXiv:2611.31577": {
       "arxiv": "2611.31577",
@@ -12434,6 +12587,14 @@
       "title": "ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation",
       "url": "https://www.semanticscholar.org/paper/b33bdd16b5825b57c0ba5ccc193af65fd04d1311"
     },
+    "arXiv:2611.32529": {
+      "arxiv": "2611.32529",
+      "checked": "2026-12-21",
+      "citations": 5,
+      "source": "openalex",
+      "title": "ContinualDrive: A Deployment-Anchored, Multi-Axis Benchmark for Continual Updates of Learned Driving Planners",
+      "url": "https://openalex.org/W7239877274"
+    },
     "arXiv:2611.32579": {
       "arxiv": "2611.32579",
       "checked": "2026-12-21",
@@ -12441,6 +12602,14 @@
       "source": "semanticscholar",
       "title": "Follow-Bench 2.0: An End-to-End 3D Benchmark for Socially-Aware Robot Person Following",
       "url": "https://www.semanticscholar.org/paper/a2afa50050f9d1d5596fcfd7a8c5d4c07fa726af"
+    },
+    "arXiv:2611.32649": {
+      "arxiv": "2611.32649",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds",
+      "url": "https://openalex.org/W7239884041"
     },
     "arXiv:2611.32683": {
       "arxiv": "2611.32683",
@@ -12506,6 +12675,22 @@
       "title": "FailPoint-X: A Policy-Matched, Failure-Anchored Benchmark for Offline VLA Post-Training from Human Takeovers",
       "url": "https://www.semanticscholar.org/paper/101d69005567f6b6c32fc14c7179b6a879b4e7cf"
     },
+    "arXiv:2611.33794": {
+      "arxiv": "2611.33794",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "openalex",
+      "title": "Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies",
+      "url": "https://openalex.org/W7240046383"
+    },
+    "arXiv:2611.33878": {
+      "arxiv": "2611.33878",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "openalex",
+      "title": "Off the Driven Path: Transferable Road Understanding in Driving VLAs",
+      "url": "https://openalex.org/W7240103720"
+    },
     "arXiv:2611.33934": {
       "arxiv": "2611.33934",
       "checked": "2026-12-21",
@@ -12521,6 +12706,14 @@
       "source": "semanticscholar",
       "title": "WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics",
       "url": "https://www.semanticscholar.org/paper/5bdf6d01180a9c965c8db0a5daa21e85e63b4b20"
+    },
+    "arXiv:2611.34297": {
+      "arxiv": "2611.34297",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "BOT-Scale: A Traceable Evaluation Methodology for Robotic Manipulation",
+      "url": "https://openalex.org/W7240092971"
     },
     "arXiv:2611.34328": {
       "arxiv": "2611.34328",
@@ -12545,6 +12738,30 @@
       "source": "semanticscholar",
       "title": "Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation",
       "url": "https://www.semanticscholar.org/paper/bcdaf27f3f03881d50a3b3e46a8b451b91b158ad"
+    },
+    "arXiv:2611.34925": {
+      "arxiv": "2611.34925",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics",
+      "url": "https://openalex.org/W7240100879"
+    },
+    "arXiv:2611.35809": {
+      "arxiv": "2611.35809",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "Changing Environments, Grounded Decisions: SADrive, A Real-World Driving Dataset for Scene-Action Association Learning",
+      "url": "https://openalex.org/W7241584418"
+    },
+    "arXiv:2611.36124": {
+      "arxiv": "2611.36124",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "Origami as a Real-Image Benchmark for Procedural State-Transition Reasoning",
+      "url": "https://openalex.org/W7241603642"
     },
     "arXiv:2611.36256": {
       "arxiv": "2611.36256",
@@ -12586,6 +12803,14 @@
       "title": "SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence",
       "url": "https://www.semanticscholar.org/paper/b6c28d7d61a39713c2a0cd28c4e990685589ae8c"
     },
+    "arXiv:2611.36881": {
+      "arxiv": "2611.36881",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "WorldOcc: A Real-Time Occupancy Simulator Towards Closed-Loop Evaluation with Diverse and Learnable Traffic Behaviors",
+      "url": "https://openalex.org/W7241584316"
+    },
     "arXiv:2611.37041": {
       "arxiv": "2611.37041",
       "checked": "2026-12-21",
@@ -12609,6 +12834,1294 @@
       "source": "semanticscholar",
       "title": "Benchmarking Bimanual Occluded Grasping through State-Grounded Progress and Interaction Precision",
       "url": "https://www.semanticscholar.org/paper/4c68ba57ff81044edd6b16b9925927e98692c59c"
+    },
+    "arXiv:2611.37955": {
+      "arxiv": "2611.37955",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "url": "https://openalex.org/W7241661867"
+    },
+    "arXiv:2611.38430": {
+      "arxiv": "2611.38430",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "SafeCasa: A Benchmark Dataset for Physical Safety in Household Robotic Manipulation",
+      "url": "https://openalex.org/W7242019442"
+    },
+    "arXiv:2611.38438": {
+      "arxiv": "2611.38438",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "FireGround: Benchmarking Embodied Decision-Making in Dynamic Residential Fires",
+      "url": "https://openalex.org/W7242019829"
+    },
+    "arXiv:2611.38699": {
+      "arxiv": "2611.38699",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "DexWM-Bench: Evaluating Fine-Grained Control and Interaction Fidelity for Dexterous World Models",
+      "url": "https://openalex.org/W7241960678"
+    },
+    "arXiv:2611.38808": {
+      "arxiv": "2611.38808",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation?",
+      "url": "https://openalex.org/W7241955805"
+    },
+    "arXiv:2611.39127": {
+      "arxiv": "2611.39127",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "Grounded Deliberations Help Multi-Robot Teams Collaborate on High-Stakes Tasks",
+      "url": "https://openalex.org/W7241976992"
+    },
+    "arXiv:2611.39243": {
+      "arxiv": "2611.39243",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "Beyond the Task: What Patterns Do Multimodal Agents Pick Up While Doing Their Job?",
+      "url": "https://openalex.org/W7242014498"
+    },
+    "arXiv:2611.39384": {
+      "arxiv": "2611.39384",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "UAV-CinePilot: Can Embodied Foundation Models Master Autonomous Aerial Cinematography?",
+      "url": "https://openalex.org/W7241982321"
+    },
+    "arXiv:2611.39740": {
+      "arxiv": "2611.39740",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "SpatialProbe: Diagnosing Internal 3D Representations of Vision-Language Models for Fine-Grained Spatial Reasoning",
+      "url": "https://openalex.org/W7241957771"
+    },
+    "arXiv:2611.40424": {
+      "arxiv": "2611.40424",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "PhysiOmniDuplex-Bench: A Benchmark for Embodied Interactive Agents in Real-World Physical Environments",
+      "url": "https://openalex.org/W7242028111"
+    },
+    "arXiv:2611.40699": {
+      "arxiv": "2611.40699",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "openalex",
+      "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+      "url": "https://openalex.org/W7241989532"
+    },
+    "arXiv:2611.40897": {
+      "arxiv": "2611.40897",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "openalex",
+      "title": "GWMDriveVLA: A Comprehensive Benchmark for Driving Vision-Language-Action Models",
+      "url": "https://openalex.org/W7241995334"
+    },
+    "arXiv:2611.40931": {
+      "arxiv": "2611.40931",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "RoboGrade: Measuring Robotic Execution Quality Beyond Binary Success",
+      "url": "https://openalex.org/W7241952673"
+    },
+    "arXiv:2611.40972": {
+      "arxiv": "2611.40972",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+      "url": "https://openalex.org/W7242002287"
+    },
+    "arXiv:2611.41336": {
+      "arxiv": "2611.41336",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "RoboBuilder: A Precision Assembly Benchmark for Robot Foundation Models",
+      "url": "https://openalex.org/W7241972631"
+    },
+    "arXiv:2611.41337": {
+      "arxiv": "2611.41337",
+      "checked": "2026-12-21",
+      "citations": 4,
+      "source": "openalex",
+      "title": "HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation",
+      "url": "https://openalex.org/W7241966047"
+    },
+    "arXiv:2611.41406": {
+      "arxiv": "2611.41406",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "openalex",
+      "title": "Look Before You Jump In: A Closed-Loop Benchmark of Household Hazards for VLM Agents and VLAs",
+      "url": "https://openalex.org/W7241992239"
+    },
+    "arXiv:2611.41423": {
+      "arxiv": "2611.41423",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "openalex",
+      "title": "MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning",
+      "url": "https://openalex.org/W7241974087"
+    },
+    "arXiv:2611.41449": {
+      "arxiv": "2611.41449",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "A Dataset and Benchmark for End-of-Life Desktop Disassembly",
+      "url": "https://openalex.org/W7241980401"
+    },
+    "arXiv:2611.41460": {
+      "arxiv": "2611.41460",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "VRBench: Offline Evaluation of Robotic Manipulation Ability of VLMs",
+      "url": "https://openalex.org/W7242007722"
+    },
+    "arXiv:2611.41642": {
+      "arxiv": "2611.41642",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation",
+      "url": "https://openalex.org/W7242016401"
+    },
+    "arXiv:2611.41757": {
+      "arxiv": "2611.41757",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
+      "url": "https://openalex.org/W7242008317"
+    },
+    "arXiv:2612.00270": {
+      "arxiv": "2612.00270",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "openalex",
+      "title": "WM-TRUST: Beyond Perceptual Fidelity, Auditing World Model Trustworthiness and Causal Consistency",
+      "url": "https://openalex.org/W7242030181"
+    },
+    "arXiv:2612.00725": {
+      "arxiv": "2612.00725",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "openalex",
+      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+      "url": "https://openalex.org/W7242029922"
+    },
+    "arXiv:2612.00917": {
+      "arxiv": "2612.00917",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "openalex",
+      "title": "Can VLMs Reason When to Stop for Human Safety?",
+      "url": "https://openalex.org/W7242185983"
+    },
+    "arXiv:2612.01021": {
+      "arxiv": "2612.01021",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "UAV-ON 2.0: Towards Realistic Aerial Object-Goal Navigation",
+      "url": "https://openalex.org/W7242299308"
+    },
+    "arXiv:2612.01063": {
+      "arxiv": "2612.01063",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "GESTO: Can Robot Policies Act on What We Mean, Not Just What We Say?",
+      "url": "https://openalex.org/W7242201228"
+    },
+    "arXiv:2612.01180": {
+      "arxiv": "2612.01180",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "LumiBench: Benchmarking Illumination Robustness in Robotic Manipulation Policies",
+      "url": "https://openalex.org/W7242171269"
+    },
+    "arXiv:2612.01192": {
+      "arxiv": "2612.01192",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "When Attribute Cues Bypass Prohibitions: Evaluating Constraint Adherence in Vision-Language-Action Models",
+      "url": "https://openalex.org/W7242219818"
+    },
+    "arXiv:2612.01237": {
+      "arxiv": "2612.01237",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts",
+      "url": "https://openalex.org/W7242302280"
+    },
+    "arXiv:2612.01475": {
+      "arxiv": "2612.01475",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution",
+      "url": "https://openalex.org/W7242328452"
+    },
+    "arXiv:2612.01530": {
+      "arxiv": "2612.01530",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "openalex",
+      "title": "ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models",
+      "url": "https://openalex.org/W7242132330"
+    },
+    "arXiv:2612.01678": {
+      "arxiv": "2612.01678",
+      "checked": "2026-12-21",
+      "citations": 4,
+      "source": "openalex",
+      "title": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation",
+      "url": "https://openalex.org/W7242288844"
+    },
+    "arXiv:2612.01851": {
+      "arxiv": "2612.01851",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows",
+      "url": "https://openalex.org/W7242111483"
+    },
+    "arXiv:2612.02012": {
+      "arxiv": "2612.02012",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents",
+      "url": "https://openalex.org/W7242270301"
+    },
+    "arXiv:2612.02100": {
+      "arxiv": "2612.02100",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing",
+      "url": "https://openalex.org/W7242109702"
+    },
+    "arXiv:2612.02116": {
+      "arxiv": "2612.02116",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "How Should Robots Act? Evaluating Preference-Aligned Mobile Manipulation",
+      "url": "https://openalex.org/W7242215079"
+    },
+    "arXiv:2612.02179": {
+      "arxiv": "2612.02179",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "LiRA-Bench: Fine-Grained Evaluation of Lighting Robustness and Augmentation for Robotic Manipulation",
+      "url": "https://openalex.org/W7242180849"
+    },
+    "arXiv:2612.02825": {
+      "arxiv": "2612.02825",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "You Better Be Sure: Evaluating Corrective Input Text on Driving-Based VLA Models",
+      "url": "https://openalex.org/W7242346225"
+    },
+    "arXiv:2612.03165": {
+      "arxiv": "2612.03165",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
+      "url": "https://openalex.org/W7242346420"
+    },
+    "arXiv:2612.03204": {
+      "arxiv": "2612.03204",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "openalex",
+      "title": "Measuring Agentic Physical Reasoning",
+      "url": "https://openalex.org/W7242346077"
+    },
+    "arXiv:2612.03452": {
+      "arxiv": "2612.03452",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "Robot Control Does Not Make Agents More Robust to Visual Attacks",
+      "url": "https://openalex.org/W7242384372"
+    },
+    "arXiv:2612.03793": {
+      "arxiv": "2612.03793",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "StreamDriveBench: One Event, Three Tests, One Blind Spot",
+      "url": "https://openalex.org/W7242471512"
+    },
+    "arXiv:2612.04318": {
+      "arxiv": "2612.04318",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "openalex",
+      "title": "A Pilot of Robots' Last Exam",
+      "url": "https://openalex.org/W7242490994"
+    },
+    "arXiv:2612.04350": {
+      "arxiv": "2612.04350",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "openalex",
+      "title": "ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait",
+      "url": "https://openalex.org/W7242537255"
+    },
+    "arXiv:2612.04362": {
+      "arxiv": "2612.04362",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "semanticscholar",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "url": "https://www.semanticscholar.org/paper/0649776f6547a19cf55dd7135021ca0457b61148"
+    },
+    "arXiv:2612.04935": {
+      "arxiv": "2612.04935",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "PingParty: Real-Time Coordination of Embodied Agent Teams",
+      "url": "https://www.semanticscholar.org/paper/677f568f063ad7e616dac71918ff90e939256f2d"
+    },
+    "arXiv:2612.04960": {
+      "arxiv": "2612.04960",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "FINEST: A Benchmark for Submillimeter Robotic Insertion with Exploratory Demonstrations and Force Feedback",
+      "url": "https://www.semanticscholar.org/paper/89153283cc40aeb9881b5eaf4348b12ef57e9d86"
+    },
+    "arXiv:2612.05026": {
+      "arxiv": "2612.05026",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions",
+      "url": "https://www.semanticscholar.org/paper/25898d298c36b3ad0532a47d4c12bb43a757ea30"
+    },
+    "arXiv:2612.05396": {
+      "arxiv": "2612.05396",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+      "url": "https://www.semanticscholar.org/paper/978130e6809d01eb67d413962761d735147e11c6"
+    },
+    "arXiv:2612.05699": {
+      "arxiv": "2612.05699",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+      "url": "https://www.semanticscholar.org/paper/adacc574113d0d609a34c7a85eb0928738a37e52"
+    },
+    "arXiv:2612.05836": {
+      "arxiv": "2612.05836",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures",
+      "url": "https://www.semanticscholar.org/paper/eb079dd4672ef3b3e2a805609f7cb33292364d44"
+    },
+    "arXiv:2612.06219": {
+      "arxiv": "2612.06219",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response",
+      "url": "https://www.semanticscholar.org/paper/c9cf9a5fda332854417f4d6b185127467b7b6c31"
+    },
+    "arXiv:2612.06567": {
+      "arxiv": "2612.06567",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "SirenScene: Evaluating Video World Models in Emergency-Vehicle Scenarios",
+      "url": "https://www.semanticscholar.org/paper/03795fae46c2aae402b55af2216533b9f73b9dc4"
+    },
+    "arXiv:2612.08034": {
+      "arxiv": "2612.08034",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "semanticscholar",
+      "title": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+      "url": "https://www.semanticscholar.org/paper/7a9fcf58bf1b7b3ec47df35b998b20bf361af053"
+    },
+    "arXiv:2612.08379": {
+      "arxiv": "2612.08379",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents",
+      "url": "https://www.semanticscholar.org/paper/2dbf0ac9f2772294d00e4c7d285a1c82c25c8a74"
+    },
+    "arXiv:2612.08560": {
+      "arxiv": "2612.08560",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "RoboMetriX: Benchmarking Metric-Constrained Manipulation for Vision-Language Models",
+      "url": "https://www.semanticscholar.org/paper/fc3cbc28e834df75e36cbd6d37fdc3a019db30f4"
+    },
+    "arXiv:2612.08574": {
+      "arxiv": "2612.08574",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV",
+      "url": "https://www.semanticscholar.org/paper/961737a121a3ee943c9943fdda68076c0a1f440d"
+    },
+    "arXiv:2612.08593": {
+      "arxiv": "2612.08593",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "semanticscholar",
+      "title": "LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?",
+      "url": "https://www.semanticscholar.org/paper/a14e1d45451a3036abe05b3f02b01937c77b6388"
+    },
+    "arXiv:2612.08833": {
+      "arxiv": "2612.08833",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "SwarmEQA: Multi-UAV Embodied Question Answering",
+      "url": "https://www.semanticscholar.org/paper/47025add47c3d933a3e0fdd847719e1370fb05ac"
+    },
+    "arXiv:2612.08887": {
+      "arxiv": "2612.08887",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?",
+      "url": "https://www.semanticscholar.org/paper/76b435e9bb39cbde3cd6ddedf2038049811b3221"
+    },
+    "arXiv:2612.09300": {
+      "arxiv": "2612.09300",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Battle Robots: Evaluating Agents through Robot Design and Simulated Combat",
+      "url": "https://www.semanticscholar.org/paper/98ab122c12fd20e29f97e170ea5a79c369972120"
+    },
+    "arXiv:2612.09378": {
+      "arxiv": "2612.09378",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models",
+      "url": "https://www.semanticscholar.org/paper/ef878bf815aba9767a6c375ec12545333fd1310d"
+    },
+    "arXiv:2612.09980": {
+      "arxiv": "2612.09980",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench",
+      "url": "https://www.semanticscholar.org/paper/62217ec3b9232979b19902c3a622ce9e98049907"
+    },
+    "arXiv:2612.10080": {
+      "arxiv": "2612.10080",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "PhysicalHarm: Safety Testing of Foundation Models for Robotics",
+      "url": "https://www.semanticscholar.org/paper/0d929276c331af7c413b0337f3aadbb8fa214720"
+    },
+    "arXiv:2612.10187": {
+      "arxiv": "2612.10187",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Acting Without Knowing: Multimodal Models Do Not Yet Understand the Consequences of Their Actions",
+      "url": "https://www.semanticscholar.org/paper/2bda6e4dd2c5dbaeed8e1005b8fe31995db650e4"
+    },
+    "arXiv:2612.10347": {
+      "arxiv": "2612.10347",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "RAMACoBench: A Real-Time Asynchronous Closed-Loop Benchmark for Autonomous Driving under Realistic Temporal Constraints",
+      "url": "https://www.semanticscholar.org/paper/e327e03cff1d33eb3050de7129387fc897ab291f"
+    },
+    "arXiv:2612.10501": {
+      "arxiv": "2612.10501",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents",
+      "url": "https://www.semanticscholar.org/paper/189191e10505601e34fdd729700254291f2a8a06"
+    },
+    "arXiv:2612.10561": {
+      "arxiv": "2612.10561",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "RoboDeliberator: Benchmarking Agentic Cognitive Capabilities in Interactive Embodied Tasks",
+      "url": "https://www.semanticscholar.org/paper/1bb056d55ca31390e4c7f7712b8e04bd30348aa8"
+    },
+    "arXiv:2612.10698": {
+      "arxiv": "2612.10698",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "TutelaBench: Evaluating the Safety of LLM Planners for Care Robots Among Simulated Humans",
+      "url": "https://www.semanticscholar.org/paper/1867f12f0e1621d3bc571c7e342f7d4a18bdfd2e"
+    },
+    "arXiv:2612.11069": {
+      "arxiv": "2612.11069",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play",
+      "url": "https://www.semanticscholar.org/paper/f8c1585fb11a3e6e80288153a0348bd017b570fe"
+    },
+    "arXiv:2612.11226": {
+      "arxiv": "2612.11226",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "ELLSA-Bench: Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction",
+      "url": "https://www.semanticscholar.org/paper/53c6a69db53a1614481c7cdd058ead1e59e7b887"
+    },
+    "arXiv:2612.11498": {
+      "arxiv": "2612.11498",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+      "url": "https://www.semanticscholar.org/paper/d2aece016b1fcb66883ad1db011c9e6d22a876e2"
+    },
+    "arXiv:2612.11851": {
+      "arxiv": "2612.11851",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "WorldTruth: Benchmarking Failure Fidelity in Robotic World Models",
+      "url": "https://www.semanticscholar.org/paper/c2d032a28a32979c2637644c894af7e8b54597fd"
+    },
+    "arXiv:2612.11870": {
+      "arxiv": "2612.11870",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "url": "https://www.semanticscholar.org/paper/0454e1a6abeac24b0f172962947606db727f5ab8"
+    },
+    "arXiv:2612.11964": {
+      "arxiv": "2612.11964",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models",
+      "url": "https://www.semanticscholar.org/paper/6c12c6e713a000ba6c77e3f8c8584549a9c58dec"
+    },
+    "arXiv:2612.11970": {
+      "arxiv": "2612.11970",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models",
+      "url": "https://www.semanticscholar.org/paper/2a6d8b72310e2a5ce024451446c2bcb841e0f0c3"
+    },
+    "arXiv:2612.11989": {
+      "arxiv": "2612.11989",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks",
+      "url": "https://www.semanticscholar.org/paper/239664e5866e968b12bc52fd9f9c69c62d349e92"
+    },
+    "arXiv:2612.12064": {
+      "arxiv": "2612.12064",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies",
+      "url": "https://www.semanticscholar.org/paper/13290c13bd53fd327fde44e246b603db4b32ff90"
+    },
+    "arXiv:2612.12106": {
+      "arxiv": "2612.12106",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "semanticscholar",
+      "title": "FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments",
+      "url": "https://www.semanticscholar.org/paper/75e1ee5a3602e789986bf4b00b4353d6af7c58f0"
+    },
+    "arXiv:2612.13170": {
+      "arxiv": "2612.13170",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models",
+      "url": "https://www.semanticscholar.org/paper/f7fa413f8b96227e04858d0bd5aab5ec6b2779e1"
+    },
+    "arXiv:2612.13258": {
+      "arxiv": "2612.13258",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis",
+      "url": "https://www.semanticscholar.org/paper/af5ff46cee2473d7e15005d99bb6fefc53883321"
+    },
+    "arXiv:2612.13404": {
+      "arxiv": "2612.13404",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding",
+      "url": "https://www.semanticscholar.org/paper/b8fad79e74774e3b0ee25fb07e0d3fca82f4be37"
+    },
+    "arXiv:2612.13599": {
+      "arxiv": "2612.13599",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "EventPilot: Event Cameras for Dynamic Driving Reasoning and Planning",
+      "url": "https://www.semanticscholar.org/paper/89320d47d0e304ff20c6e98100cc8f13d06dfb3d"
+    },
+    "arXiv:2612.13613": {
+      "arxiv": "2612.13613",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms",
+      "url": "https://www.semanticscholar.org/paper/5f89ebad0799383a2285c23e557dca267c34b923"
+    },
+    "arXiv:2612.13899": {
+      "arxiv": "2612.13899",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+      "url": "https://www.semanticscholar.org/paper/65125c9d4e3abde7df6e47216d0a96f4333a19cb"
+    },
+    "arXiv:2612.14180": {
+      "arxiv": "2612.14180",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Out of Nowhere: Geometry-Grounded, Training-Free Insertion of Vulnerable Road Users for Stress-Testing Driving Models",
+      "url": "https://www.semanticscholar.org/paper/9e3fd38ba5f1c55dfee8890e5cb757c6a56eb0a1"
+    },
+    "arXiv:2612.14646": {
+      "arxiv": "2612.14646",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs",
+      "url": "https://www.semanticscholar.org/paper/5e2a2cacfc9ec670d673b6d1cb18b4472f3bd252"
+    },
+    "arXiv:2612.14725": {
+      "arxiv": "2612.14725",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+      "url": "https://www.semanticscholar.org/paper/c7f2c967193d5d9287ec4e4644dc8c6576f19ebd"
+    },
+    "arXiv:2612.14847": {
+      "arxiv": "2612.14847",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models",
+      "url": "https://www.semanticscholar.org/paper/296e15aa209c6cb2e42d8847cb0190fdcc0cce57"
+    },
+    "arXiv:2612.15228": {
+      "arxiv": "2612.15228",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
+      "url": "https://www.semanticscholar.org/paper/cb34167d47b4c590ea5b64883566c6968aa4a491"
+    },
+    "arXiv:2612.15352": {
+      "arxiv": "2612.15352",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "semanticscholar",
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "url": "https://www.semanticscholar.org/paper/9b4f87e1e836b67c8efbc8cbff7302ae1140ef78"
+    },
+    "arXiv:2612.15479": {
+      "arxiv": "2612.15479",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+      "url": "https://www.semanticscholar.org/paper/3aa2fe9ff2226e3157c236fe319f559810b0f50e"
+    },
+    "arXiv:2612.15836": {
+      "arxiv": "2612.15836",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "FoosBench: A Real-Robot Adversarial Benchmark",
+      "url": "https://www.semanticscholar.org/paper/26085efc4851f6c0a8346172a6b6bbfb37354feb"
+    },
+    "arXiv:2612.16100": {
+      "arxiv": "2612.16100",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "DebrisBench: Evaluating and Improving Robotic Grasping and Sorting of Construction and Demolition Waste",
+      "url": "https://www.semanticscholar.org/paper/1f324afee776ee0f11cb79261a3db3c0f9dc01bd"
+    },
+    "arXiv:2612.16572": {
+      "arxiv": "2612.16572",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Robust 3D Spatial Reasoning under Point-Cloud Degradation: From Diagnosis to Geometry-Anchored Visual Token Restoration",
+      "url": "https://www.semanticscholar.org/paper/fcf97c48502f62b87d4144c0d2a3b18ebbe023ad"
+    },
+    "arXiv:2612.16879": {
+      "arxiv": "2612.16879",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "What to Follow in In-Context Imitation Learning",
+      "url": "https://www.semanticscholar.org/paper/74571455fd346c25052f267aa5ce1f9efd803e5d"
+    },
+    "arXiv:2612.16936": {
+      "arxiv": "2612.16936",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "MIRACLE: A Benchmark for Robot Imitation from Actionless Demonstrations under Embodiment Shift",
+      "url": "https://www.semanticscholar.org/paper/842cfdf6b7434c90cb89e3c9f2d86b414bc9767c"
+    },
+    "arXiv:2612.17071": {
+      "arxiv": "2612.17071",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+      "url": "https://www.semanticscholar.org/paper/b80eac2a3939c7c4781ddc65c7d29397497f920b"
+    },
+    "arXiv:2612.17223": {
+      "arxiv": "2612.17223",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents",
+      "url": "https://www.semanticscholar.org/paper/5777266a37065353e3a10ff138550de3dd2bdd1a"
+    },
+    "arXiv:2612.17522": {
+      "arxiv": "2612.17522",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?",
+      "url": "https://www.semanticscholar.org/paper/536fe9b030951e945ae02d9e3457646d1c850c79"
+    },
+    "arXiv:2612.17541": {
+      "arxiv": "2612.17541",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+      "url": "https://www.semanticscholar.org/paper/411ebecb780ba10a9f01ca171e3e47e647a5d924"
+    },
+    "arXiv:2612.17870": {
+      "arxiv": "2612.17870",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies",
+      "url": "https://www.semanticscholar.org/paper/9a0c2e9ae0bdf3312b423c1afa7bcc1f0d7c1af3"
+    },
+    "arXiv:2612.17877": {
+      "arxiv": "2612.17877",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "ViewFly: Semantic Viewpoint Goal Planning for Zero-Shot Aerial Vision-and-Language Navigation",
+      "url": "https://www.semanticscholar.org/paper/e869acfd06fe8bb0af32020f6f04ec79fbc33f62"
+    },
+    "arXiv:2612.18078": {
+      "arxiv": "2612.18078",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "SCOUT: A Robot-Aware Deployment Framework for Open-Vocabulary Detection on Resource-Constrained Mobile Robots",
+      "url": "https://www.semanticscholar.org/paper/79a0ce2c5f152249306420e9f9f9d04fadf5be15"
+    },
+    "arXiv:2612.18155": {
+      "arxiv": "2612.18155",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "NAVSIMv2+: When Does LiDAR Help End-to-End Driving?",
+      "url": "https://www.semanticscholar.org/paper/64c07fdca19d2f3e8cd995ce7d5ab87c7aed53ad"
+    },
+    "arXiv:2612.19403": {
+      "arxiv": "2612.19403",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "CoEgoGuide: Learning Handler-Aware Navigation for Robot Guide Dogs from Paired Robot and Human Egocentric Views",
+      "url": "https://www.semanticscholar.org/paper/6a24b357c6309afccaf4566e89f43eccceaf1799"
+    },
+    "arXiv:2612.19531": {
+      "arxiv": "2612.19531",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands",
+      "url": "https://www.semanticscholar.org/paper/539a7cd837717bf1ce99c1c7c1c30c4da28f998a"
+    },
+    "arXiv:2612.20068": {
+      "arxiv": "2612.20068",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "ReMemGeo: Recurrent Memory of Geometry for UAV Navigation",
+      "url": "https://www.semanticscholar.org/paper/c10016d181251af3697a2e784f88c01bc100580b"
+    },
+    "arXiv:2612.20084": {
+      "arxiv": "2612.20084",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity",
+      "url": "https://www.semanticscholar.org/paper/bfbb063af56d7e609e2c52ae84d24d06b467dfc2"
+    },
+    "arXiv:2612.20218": {
+      "arxiv": "2612.20218",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "semanticscholar",
+      "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+      "url": "https://www.semanticscholar.org/paper/4d2c90db354e028bd21c2170915bf984ccb47a76"
+    },
+    "arXiv:2612.20459": {
+      "arxiv": "2612.20459",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "MemoryDP: Memory-Augmented Causal Diffusion Policy for State-Ambiguous Manipulation",
+      "url": "https://www.semanticscholar.org/paper/844a14a60ab2dc5b6c9b4cb0d5986268c7e781f7"
+    },
+    "arXiv:2612.20635": {
+      "arxiv": "2612.20635",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "ArtiLogic: Manual-Grounded Generation of 3D Appliances with Physically Executable Logic",
+      "url": "https://www.semanticscholar.org/paper/217a17f686ccb1aa61ed2d50c6fae0a36224fd92"
+    },
+    "arXiv:2612.20732": {
+      "arxiv": "2612.20732",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model",
+      "url": "https://www.semanticscholar.org/paper/57a7ea8211ff89152795862b85ccba5757bce476"
+    },
+    "arXiv:2612.20880": {
+      "arxiv": "2612.20880",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Beyond Task Success: Benchmarking and Improving Manipulation Safety in Cluttered Scenes",
+      "url": "https://www.semanticscholar.org/paper/489e2b880e236dfc06c152f1a0b457960f3615f7"
+    },
+    "arXiv:2612.21161": {
+      "arxiv": "2612.21161",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Which VLAs Learn a Grasp That Transfers to New Object Positions?",
+      "url": "https://www.semanticscholar.org/paper/806749bcf834eaf4f8c24679b0e0077dfe9954ac"
+    },
+    "arXiv:2612.21448": {
+      "arxiv": "2612.21448",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Reasoning, Planning, Action: Physical-structured reasoning and dynamic planning for Articulated Object Manipulation Policy Learning",
+      "url": "https://www.semanticscholar.org/paper/65b0428ae63fb9a0c127d3af817d8bb0de142001"
+    },
+    "arXiv:2612.21537": {
+      "arxiv": "2612.21537",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "DexMem: Powering Dexterity with Visual and Tactile Memory",
+      "url": "https://www.semanticscholar.org/paper/df0395fd2d68fc2900fac5ac01b6698a82431d3c"
+    },
+    "arXiv:2612.21781": {
+      "arxiv": "2612.21781",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Vision-Grounded Metric Primitives for Precise and Compositional Robotic Manipulation",
+      "url": "https://www.semanticscholar.org/paper/fc702ad5f3172997392e938cfbe8a9f6bd83e57c"
+    },
+    "arXiv:2612.21936": {
+      "arxiv": "2612.21936",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "url": "https://www.semanticscholar.org/paper/89e395dc4a2039a76f0976f5d7f18f1598abff3f"
+    },
+    "arXiv:2612.21997": {
+      "arxiv": "2612.21997",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "FunFrame: Function-Centric Role Frames for Embodied Interaction",
+      "url": "https://www.semanticscholar.org/paper/a7eb492da9f3a37f2b481ee28e8b7aa7121e0aee"
+    },
+    "arXiv:2612.22279": {
+      "arxiv": "2612.22279",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework",
+      "url": "https://www.semanticscholar.org/paper/e6022d79106b767deee3f273a4585564cd7b8001"
+    },
+    "arXiv:2612.23083": {
+      "arxiv": "2612.23083",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure",
+      "url": "https://www.semanticscholar.org/paper/364967c5138a6de71fdfb1d56ce638f30b8c022d"
+    },
+    "arXiv:2612.23203": {
+      "arxiv": "2612.23203",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities",
+      "url": "https://www.semanticscholar.org/paper/aabb330bad377f1957a8660daf8ce27bc464625d"
+    },
+    "arXiv:2612.23479": {
+      "arxiv": "2612.23479",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance",
+      "url": "https://www.semanticscholar.org/paper/caa9ff1476581edf2410d34a52ca68acada93836"
+    },
+    "arXiv:2612.24035": {
+      "arxiv": "2612.24035",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Cross-Vehicle Benchmarking of Lateral Path-Tracking Controllers for Autonomous Driving: Tracking Accuracy, Steering Oscillation, and Computational Feasibility",
+      "url": "https://www.semanticscholar.org/paper/da84a4a46c79685068e643a6ea714240f31230b7"
+    },
+    "arXiv:2612.24106": {
+      "arxiv": "2612.24106",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Learning to Understand Specified 3D Coordinate Systems for Spatial Reasoning and Action",
+      "url": "https://www.semanticscholar.org/paper/27bf9be8329af81f73728db76d16905b659f9b54"
+    },
+    "arXiv:2612.24126": {
+      "arxiv": "2612.24126",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "NavHumans: Safety-Critical Pedestrian Scenarios for Post-Training and Closed-Loop Evaluation",
+      "url": "https://www.semanticscholar.org/paper/918992bbb06f34c742eb4f2656c79541a3732670"
+    },
+    "arXiv:2612.24283": {
+      "arxiv": "2612.24283",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
+      "url": "https://www.semanticscholar.org/paper/ac02e40f1b6d412a3a0a0f2e1100fe11d7a4f3ee"
+    },
+    "arXiv:2612.24290": {
+      "arxiv": "2612.24290",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition",
+      "url": "https://www.semanticscholar.org/paper/d57ab0cf703b1b7f88c8a7c61f64ff39a0fea0c7"
+    },
+    "arXiv:2612.24436": {
+      "arxiv": "2612.24436",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Monocular Autonomous Drone Racing From Lab to Field: Lessons From the A2RL x DCL 2025 Championship",
+      "url": "https://www.semanticscholar.org/paper/44d283a7e4acf8768c043b24dffbf1502b474b4a"
+    },
+    "arXiv:2612.24503": {
+      "arxiv": "2612.24503",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching",
+      "url": "https://www.semanticscholar.org/paper/4e7c21c1378219262ebf82a76adc9bb1441bd3ce"
+    },
+    "arXiv:2612.24575": {
+      "arxiv": "2612.24575",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "RoboTouch: Benchmarking the Robustness of Visuo-Tactile Manipulation under Tactile Observation Failures",
+      "url": "https://www.semanticscholar.org/paper/5a93be1e1d725cab3e51c4acbe95defbc905409e"
+    },
+    "arXiv:2612.24717": {
+      "arxiv": "2612.24717",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "How Do Large Language and Vision-Language Models Pack a Box? Evaluating AI Models for Grocery Packing Sequences",
+      "url": "https://www.semanticscholar.org/paper/0e1328018965ddb36aaa47a3d8404ad5c291ec30"
+    },
+    "arXiv:2612.24753": {
+      "arxiv": "2612.24753",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle",
+      "url": "https://www.semanticscholar.org/paper/58e9219fde51313d79fda9c5f814538f5a10dbf1"
+    },
+    "arXiv:2612.25045": {
+      "arxiv": "2612.25045",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models",
+      "url": "https://www.semanticscholar.org/paper/2c75ee8fefa6bd3eb36c212217627a6fe7ac1f76"
+    },
+    "arXiv:2612.25122": {
+      "arxiv": "2612.25122",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "url": "https://www.semanticscholar.org/paper/044fa0ff8e00381ad3c5662ddbc045573becb08f"
+    },
+    "arXiv:2612.25287": {
+      "arxiv": "2612.25287",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "semanticscholar",
+      "title": "RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents",
+      "url": "https://www.semanticscholar.org/paper/2ab7f11260abe2f6339e3d29d8390793cc6e487b"
+    },
+    "arXiv:2612.25474": {
+      "arxiv": "2612.25474",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Improving Counterfactual Action Faithfulness for Surgical World Models",
+      "url": "https://www.semanticscholar.org/paper/f883614eeabb450e700bea199e8a52db29d971e7"
+    },
+    "arXiv:2612.25717": {
+      "arxiv": "2612.25717",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "RoboQuiz 1.0: Towards General Physical Agents",
+      "url": "https://www.semanticscholar.org/paper/4dd7f6b91784f07d29d28e5e5902a1b58f0805d9"
+    },
+    "arXiv:2612.25782": {
+      "arxiv": "2612.25782",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++",
+      "url": "https://www.semanticscholar.org/paper/123fc9f236a030a38080eff12754e4dd25162421"
+    },
+    "arXiv:2612.25837": {
+      "arxiv": "2612.25837",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+      "url": "https://www.semanticscholar.org/paper/4f44d58f6b0bfc59d013224d00ac8fad439846d0"
+    },
+    "arXiv:2612.25847": {
+      "arxiv": "2612.25847",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?",
+      "url": "https://www.semanticscholar.org/paper/01cbf1f9777cd4dc2561baad6583ac36f5dd03bf"
+    },
+    "arXiv:2612.25945": {
+      "arxiv": "2612.25945",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving",
+      "url": "https://www.semanticscholar.org/paper/31fd337c23987eb49f6c68613c10de675035dfbd"
+    },
+    "arXiv:2612.26079": {
+      "arxiv": "2612.26079",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "url": "https://www.semanticscholar.org/paper/81e650c8965d8d03dfbb8e6f19247568aa606f38"
+    },
+    "arXiv:2612.26246": {
+      "arxiv": "2612.26246",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction",
+      "url": "https://www.semanticscholar.org/paper/3b0a3906c7726f9f85e41d97f5e7691886cc580f"
+    },
+    "arXiv:2612.26252": {
+      "arxiv": "2612.26252",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks",
+      "url": "https://www.semanticscholar.org/paper/63660f69fbbed4a5e6cd24a436e852cc1ef9af62"
+    },
+    "arXiv:2612.26425": {
+      "arxiv": "2612.26425",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+      "url": "https://www.semanticscholar.org/paper/487348c54f8273f9c3d79dcb0b3bd7deab590c23"
+    },
+    "arXiv:2612.27226": {
+      "arxiv": "2612.27226",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "url": "https://www.semanticscholar.org/paper/497a6efb636927b0e99dd070e16107796e9c8dd7"
+    },
+    "arXiv:2612.27334": {
+      "arxiv": "2612.27334",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
+      "url": "https://www.semanticscholar.org/paper/a4358368e6975d37068cf44696ca2e4148c9e894"
+    },
+    "arXiv:2612.27404": {
+      "arxiv": "2612.27404",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+      "url": "https://www.semanticscholar.org/paper/79f811cdfb726764ab4dbce546907fc218b9d9d3"
+    },
+    "arXiv:2612.27559": {
+      "arxiv": "2612.27559",
+      "checked": "2026-12-21",
+      "citations": 1,
+      "source": "semanticscholar",
+      "title": "Benchmarking Deep Reinforcement Learning With Runtime Safety Monitoring for Cartesian Path Tracking of Free-Floating Space Robot Manipulators",
+      "url": "https://www.semanticscholar.org/paper/7adf4eb32addc71d7b93c6ac8c0cd4de4595f576"
+    },
+    "arXiv:2612.28200": {
+      "arxiv": "2612.28200",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation",
+      "url": "https://www.semanticscholar.org/paper/ba2161f84abbe010c798fced40a7114419ae399c"
+    },
+    "arXiv:2612.28726": {
+      "arxiv": "2612.28726",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments",
+      "url": "https://www.semanticscholar.org/paper/faacd459f69585368898ecd9d2a0a0092f01dc6d"
+    },
+    "arXiv:2612.28817": {
+      "arxiv": "2612.28817",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "url": "https://www.semanticscholar.org/paper/bc621f2a68115645718ecb8c16469ee20594c958"
+    },
+    "arXiv:2612.28941": {
+      "arxiv": "2612.28941",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models",
+      "url": "https://www.semanticscholar.org/paper/85f0d3846f1ee20a08d548263e027ce4aafbf63f"
+    },
+    "arXiv:2612.28978": {
+      "arxiv": "2612.28978",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+      "url": "https://www.semanticscholar.org/paper/b0077bf21697a06943fc2a6f110df134b6e5adc0"
+    },
+    "arXiv:2612.29206": {
+      "arxiv": "2612.29206",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Tail2Drive: A Collaborative Benchmark for Long-Tail Driving",
+      "url": "https://www.semanticscholar.org/paper/e4d35ac588a55612a8070c8d76e0aa1e1b1c7966"
+    },
+    "arXiv:2612.29238": {
+      "arxiv": "2612.29238",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "url": "https://www.semanticscholar.org/paper/90c9906d90b6cb076da3ddb7999e19d7919daa15"
+    },
+    "arXiv:2612.29393": {
+      "arxiv": "2612.29393",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "url": "https://www.semanticscholar.org/paper/509ae544a75a75cd7fc2bffb36c79069a5916ff2"
+    },
+    "arXiv:2612.29442": {
+      "arxiv": "2612.29442",
+      "checked": "2026-12-21",
+      "citations": 0,
+      "source": "semanticscholar",
+      "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
+      "url": "https://www.semanticscholar.org/paper/f727f956447ecb353d5cf7b51077351a9383b691"
     },
     "title:'Toy problem' as the benchmark test for teleoperation systems": {
       "arxiv": null,
@@ -12724,7 +14237,7 @@
     },
     "title:A SCALABLE BENCHMARK FOR MOTION CONTROL OF MOBILE ROBOTS": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 2,
       "source": "semanticscholar",
       "title": "A Scalable benchmark for motion control of mobile robots",
@@ -12732,7 +14245,7 @@
     },
     "title:A Simulation Benchmark for Dexterous Peg-in-Hole Assembly With Force-Tactile-Based Pose Estimation Across Multiple Embodiments": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 0,
       "source": "semanticscholar",
       "title": "A Simulation Benchmark for Dexterous Peg-in-Hole Assembly With Force-Tactile-Based Pose Estimation Across Multiple Embodiments",
@@ -12796,7 +14309,7 @@
     },
     "title:A method to benchmark the balance resilience of robots": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 6,
       "source": "semanticscholar",
       "title": "A method to benchmark the balance resilience of robots",
@@ -12820,7 +14333,7 @@
     },
     "title:A study on evaluation method for indoor guide robot": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 2,
       "source": "semanticscholar",
       "title": "A study on evaluation method for indoor guide robot",
@@ -12860,7 +14373,7 @@
     },
     "title:An Evaluation Framework to Assess Autonomous Navigation Linked to Environment Complexity": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 7,
       "source": "semanticscholar",
       "title": "An Evaluation Framework to Assess Autonomous Navigation Linked to Environment Complexity",
@@ -12996,7 +14509,7 @@
     },
     "title:Benchmark tools for evaluating AGVs at industrial environments": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 8,
       "source": "semanticscholar",
       "title": "Benchmark tools for evaluating AGVs at industrial environments",
@@ -13052,7 +14565,7 @@
     },
     "title:Benchmarking Humanoid Robot Controllers for Contact-Rich Construction Tasks": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 0,
       "source": "semanticscholar",
       "title": "Benchmarking Humanoid Robot Controllers for Contact-Rich Construction Tasks",
@@ -13100,7 +14613,7 @@
     },
     "title:Benchmarking Protocol for Grasp Planning Algorithms": {
       "arxiv": null,
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "citations": 46,
       "source": "semanticscholar",
       "title": "Benchmarking Protocol for Grasp Planning Algorithms",
@@ -13300,7 +14813,7 @@
     },
     "title:CSM: Contact Sensitivity Maps for Benchmarking Robot Collision Handling Systems": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 7,
       "source": "semanticscholar",
       "title": "CSM: Contact Sensitivity Maps for Benchmarking Robot Collision Handling Systems",
@@ -13316,7 +14829,7 @@
     },
     "title:CoEmbod: A Long-Horizon Benchmark for Multi-Agent Embodied Cooperation with Diverse Inter-Agent Dependencies": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 2,
       "source": "semanticscholar",
       "title": "CoEmbod: A Long-Horizon Benchmark for Multi-Agent Embodied Cooperation with Diverse Inter-Agent Dependencies",
@@ -13428,7 +14941,7 @@
     },
     "title:Design and Management of Field Evaluation in ImPACT Tough Robotics Challenge": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 0,
       "source": "semanticscholar",
       "title": "Design and Management of Field Evaluation in ImPACT Tough Robotics Challenge",
@@ -13572,7 +15085,7 @@
     },
     "title:EQA-MX: Embodied Question Answering using Multimodal Expression": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 28,
       "source": "semanticscholar",
       "title": "EQA-MX: Embodied Question Answering using Multimodal Expression",
@@ -13772,7 +15285,7 @@
     },
     "title:HoRoTrust: Evaluating the Trustworthiness of Multimodal Large Language Models for Household Robot Interaction": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 0,
       "source": "semanticscholar",
       "title": "HoRoTrust: Evaluating the Trustworthiness of Multimodal Large Language Models for Household Robot Interaction",
@@ -13820,7 +15333,7 @@
     },
     "title:Is OpenVLA Truly Robust? A Systematic Evaluation of Positional Robustness": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 2,
       "source": "semanticscholar",
       "title": "Is OpenVLA Truly Robust? A Systematic Evaluation of Positional Robustness",
@@ -13828,7 +15341,7 @@
     },
     "title:KitchenShift: Evaluating Zero-Shot Generalization of Imitation-Based Policy Learning Under Domain Shifts": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 35,
       "source": "semanticscholar",
       "title": "KitchenShift: Evaluating Zero-Shot Generalization of Imitation-Based Policy Learning Under Domain Shifts",
@@ -13852,7 +15365,7 @@
     },
     "title:Learning to Run Challenge: Synthesizing Physiologically Accurate Motion Using Deep Reinforcement Learning": {
       "arxiv": "1804.00198",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 76,
       "source": "semanticscholar",
       "title": "Learning to Run challenge: Synthesizing physiologically accurate motion using deep reinforcement learning",
@@ -13996,7 +15509,7 @@
     },
     "title:Multi-robot Benchmark for Collaborative Manipulation Tasks": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 0,
       "source": "semanticscholar",
       "title": "Multi-robot Benchmark for Collaborative Manipulation Tasks",
@@ -14020,7 +15533,7 @@
     },
     "title:NaviGates: A Benchmark for Indoor Navigation": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 13,
       "source": "semanticscholar",
       "title": "NaviGates: A Benchmark for Indoor Navigation",
@@ -14028,7 +15541,7 @@
     },
     "title:Navigating the Nuances: A Fine-grained Evaluation of Vision-Language Navigation": {
       "arxiv": "2409.17313",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 12,
       "source": "semanticscholar",
       "title": "Navigating the Nuances: A Fine-grained Evaluation of Vision-Language Navigation",
@@ -14060,7 +15573,7 @@
     },
     "title:Observation-contract auditing for valid modality comparison in robot manipulation benchmarks": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 1,
       "source": "semanticscholar",
       "title": "Observation-contract auditing for valid modality comparison in robot manipulation benchmarks",
@@ -14100,7 +15613,7 @@
     },
     "title:Open6DOR: Benchmarking Open-instruction 6-DoF Object Rearrangement and A VLM-based Approach": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 36,
       "source": "semanticscholar",
       "title": "Open6DOR: Benchmarking Open-instruction 6-DoF Object Rearrangement and A VLM-based Approach",
@@ -14116,7 +15629,7 @@
     },
     "title:PASG-RoboKeyBench: A Closed-Loop Automated Framework and Benchmark for Operation Primitive Extraction and Semantic Anchoring in Robotic Manipulation": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 1,
       "source": "semanticscholar",
       "title": "PASG-RoboKeyBench: A Closed-Loop Automated Framework and Benchmark for Operation Primitive Extraction and Semantic Anchoring in Robotic Manipulation",
@@ -14124,7 +15637,7 @@
     },
     "title:PEDS: Closed-Loop Benchmarking of Social Navigation across Pedestrian Behavior Models": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 2,
       "source": "semanticscholar",
       "title": "PEDS: Closed-Loop Benchmarking of Social Navigation Across Pedestrian Behavior Models",
@@ -14188,7 +15701,7 @@
     },
     "title:Performance benchmarking of quadrotor systems using time-optimal control": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 99,
       "source": "semanticscholar",
       "title": "Performance benchmarking of quadrotor systems using time-optimal control",
@@ -14220,7 +15733,7 @@
     },
     "title:Platform-Independent Benchmarks for Task and Motion Planning": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 78,
       "source": "semanticscholar",
       "title": "Platform-Independent Benchmarks for Task and Motion Planning",
@@ -14236,7 +15749,7 @@
     },
     "title:Posture Control—Human-Inspired Approaches for Humanoid Robot Benchmarking: Conceptualizing Tests, Protocols and Analyses": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 29,
       "source": "semanticscholar",
       "title": "Posture Control—Human-Inspired Approaches for Humanoid Robot Benchmarking: Conceptualizing Tests, Protocols and Analyses",
@@ -14252,7 +15765,7 @@
     },
     "title:ProcWorld: Benchmarking Large Model Planning in Reachability-Constrained Environments": {
       "arxiv": null,
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "citations": 3,
       "source": "semanticscholar",
       "title": "ProcWorld: Benchmarking Large Model Planning in Reachability-Constrained Environments",
@@ -14268,7 +15781,7 @@
     },
     "title:RAS New Quadruped Robot Challenges: Pushing the Boundaries of Robotics Research and Development [Competitions]": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 1,
       "source": "semanticscholar",
       "title": "RAS New Quadruped Robot Challenges: Pushing the Boundaries of Robotics Research and Development [Competitions]",
@@ -14308,8 +15821,8 @@
     },
     "title:ROEP: A Robotics-Oriented Evaluation Protocol for Deployment-Facing Vision–Language–Action Manipulation Policies": {
       "arxiv": null,
-      "checked": "2026-12-19",
-      "citations": 0,
+      "checked": "2026-12-21",
+      "citations": 1,
       "source": "semanticscholar",
       "title": "ROEP: A Robotics-Oriented Evaluation Protocol for Deployment-Facing Vision–Language–Action Manipulation Policies",
       "url": "https://www.semanticscholar.org/paper/c59ef5e694154be4b57a28b7d4642ff91db0942b"
@@ -14332,7 +15845,7 @@
     },
     "title:ReForm: A Robot Learning Sandbox for Deformable Linear Object Manipulation": {
       "arxiv": null,
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "citations": 37,
       "source": "semanticscholar",
       "title": "ReForm: A Robot Learning Sandbox for Deformable Linear Object Manipulation",
@@ -14380,7 +15893,7 @@
     },
     "title:RiskAwareBench: Towards Evaluating Physical Risk Awareness for High-level Planning of LLM-based Embodied Agents": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 10,
       "source": "semanticscholar",
       "title": "RiskAwareBench: Towards Evaluating Physical Risk Awareness for High-level Planning of LLM-based Embodied Agents",
@@ -14436,7 +15949,7 @@
     },
     "title:RoboCup@Home: Scientific Competition and Benchmarking for Domestic Service Robots": {
       "arxiv": null,
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "citations": 172,
       "source": "semanticscholar",
       "title": "RoboCup@Home: Scientific Competition and Benchmarking for Domestic Service Robots",
@@ -14468,7 +15981,7 @@
     },
     "title:Robot Competition to Evaluate Guidance Skill for General Users in VR Environment": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 6,
       "source": "semanticscholar",
       "title": "Robot Competition to Evaluate Guidance Skill for General Users in VR Environment",
@@ -14548,7 +16061,7 @@
     },
     "title:SocRATES: Language-Driven Scenario Generation for Evaluating Social Navigation Algorithms": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 1,
       "source": "semanticscholar",
       "title": "SocRATES: Language-Driven Scenario Generation for Evaluating Social Navigation Algorithms",
@@ -14556,7 +16069,7 @@
     },
     "title:SofaGym: An Open Platform for Reinforcement Learning Based on Soft Robot Simulations": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 61,
       "source": "semanticscholar",
       "title": "SofaGym: An Open Platform for Reinforcement Learning Based on Soft Robot Simulations",
@@ -14596,7 +16109,7 @@
     },
     "title:TEAM3 Challenge: Tasks for Multi-Human and Multi-Robot Collaboration with Voice and Gestures": {
       "arxiv": null,
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "citations": 4,
       "source": "semanticscholar",
       "title": "TEAM3 Challenge: Tasks for Multi-Human and Multi-Robot Collaboration with Voice and Gestures",
@@ -14628,7 +16141,7 @@
     },
     "title:Task board for the World Robot Summit 2020": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 3,
       "source": "semanticscholar",
       "title": "Task board for the World Robot Summit 2020",
@@ -14660,7 +16173,7 @@
     },
     "title:Test and evaluation for the minimum gap go through in IEC 62885-7 to improve reproducibility": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 0,
       "source": "semanticscholar",
       "title": "Test and evaluation for the minimum gap go through in IEC 62885-7 to improve reproducibility",
@@ -14708,7 +16221,7 @@
     },
     "title:The DARPA LAGR program: Goals, challenges, methodology, and phase I results": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 145,
       "source": "semanticscholar",
       "title": "The DARPA LAGR program: Goals, challenges, methodology, and phase I results",
@@ -14740,7 +16253,7 @@
     },
     "title:The Director Task: a Psychology-Inspired Task to Assess Cognitive and Interactive Robot Architectures": {
       "arxiv": null,
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "citations": 18,
       "source": "semanticscholar",
       "title": "The Director Task: a Psychology-Inspired Task to Assess Cognitive and Interactive Robot Architectures",
@@ -14772,7 +16285,7 @@
     },
     "title:The ICRA Robot Challenge [Competitions]": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 1,
       "source": "semanticscholar",
       "title": "The ICRA Robot Challenge [Competitions]",
@@ -14884,7 +16397,7 @@
     },
     "title:Towards Audio-Visual Navigation in Noisy Environments: A Large-Scale Benchmark Dataset and an Architecture Considering Multiple Sound-Sources": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 17,
       "source": "semanticscholar",
       "title": "Towards Audio-Visual Navigation in Noisy Environments: A Large-Scale Benchmark Dataset and an Architecture Considering Multiple Sound-Sources",
@@ -14932,7 +16445,7 @@
     },
     "title:Towards a Reference Framework for Tactile Robot Performance and Safety Benchmarking": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 28,
       "source": "semanticscholar",
       "title": "Towards a Reference Framework for Tactile Robot Performance and Safety Benchmarking",
@@ -14940,7 +16453,7 @@
     },
     "title:Towards a Test Battery to Benchmark Dexterous Performance in Teleoperated Systems": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 7,
       "source": "semanticscholar",
       "title": "Towards a Test Battery to Benchmark Dexterous Performance in Teleoperated Systems",
@@ -14948,7 +16461,7 @@
     },
     "title:Towards general purpose service robots: World Robot Summit – Partner Robot Challenge": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 11,
       "source": "semanticscholar",
       "title": "Towards general purpose service robots: World Robot Summit – Partner Robot Challenge",
@@ -14972,7 +16485,7 @@
     },
     "title:Trustworthy Evaluation of Robotic Manipulation: A New Benchmark and AutoEval Methods": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 6,
       "source": "semanticscholar",
       "title": "Trustworthy Evaluation of Robotic Manipulation: A New Benchmark and AutoEval Methods",
@@ -15068,8 +16581,8 @@
     },
     "title:World robot summit 2020 assembly challenge – summary of the competition and its outcomes*": {
       "arxiv": null,
-      "checked": "2026-12-20",
-      "citations": 12,
+      "checked": "2026-12-21",
+      "citations": 13,
       "source": "semanticscholar",
       "title": "World robot summit 2020 assembly challenge – summary of the competition and its outcomes*",
       "url": "https://www.semanticscholar.org/paper/2748186c12a82c33074ada5908c9d81802c48e8d"
@@ -15092,7 +16605,7 @@
     },
     "title:sDSPL - Towards a benchmark for general-purpose task evaluation in domestic service robots": {
       "arxiv": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "citations": 2,
       "source": "semanticscholar",
       "title": "sDSPL - Towards a benchmark for general-purpose task evaluation in domestic service robots",
@@ -15163,11 +16676,18 @@
       "stars": 47,
       "url": "https://github.com/simuguard/simuguard"
     },
+    "AMAP-ML/DriveStreamBench": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "AMAP-ML/DriveStreamBench",
+      "stars": 82,
+      "url": "https://github.com/AMAP-ML/DriveStreamBench"
+    },
     "ARISE-Initiative/robomimic": {
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "ARISE-Initiative/robomimic",
-      "stars": 1628,
+      "stars": 1629,
       "url": "https://github.com/ARISE-Initiative/robomimic"
     },
     "ARISE-Initiative/robosuite": {
@@ -15195,14 +16715,14 @@
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "AgibotTech/genie_sim",
-      "stars": 1902,
+      "stars": 1904,
       "url": "https://github.com/AgibotTech/genie_sim"
     },
     "AirVLN/AirVLN": {
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "AirVLN/AirVLN",
-      "stars": 409,
+      "stars": 410,
       "url": "https://github.com/AirVLN/AirVLN"
     },
     "AlexTraveling/AgriVLN": {
@@ -15218,6 +16738,13 @@
       "full_name": "AlexTraveling/IMAC-AgriVLN",
       "stars": 5,
       "url": "https://github.com/AlexTraveling/IMAC-AgriVLN"
+    },
+    "Alonso94/MIRACLE": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "Alonso94/MIRACLE",
+      "stars": 1,
+      "url": "https://github.com/Alonso94/MIRACLE"
     },
     "AndrejOrsula/space_robotics_bench": {
       "archived": false,
@@ -15345,6 +16872,13 @@
       "stars": 16,
       "url": "https://github.com/CognitiveAISystems/Act2Answer"
     },
+    "CognitiveAISystems/CapabilityBench": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "CognitiveAISystems/CapabilityBench",
+      "stars": 0,
+      "url": "https://github.com/CognitiveAISystems/CapabilityBench"
+    },
     "CognitiveAISystems/MIKASA-Robo": {
       "archived": false,
       "checked": "2026-12-21",
@@ -15436,6 +16970,20 @@
       "stars": 13,
       "url": "https://github.com/Dr-Xiaogaren/T2E"
     },
+    "DufreWu/VLA_HIL": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "DufreWu/VLA_HIL",
+      "stars": 1,
+      "url": "https://github.com/DufreWu/VLA_HIL"
+    },
+    "DylanOrange/EventPilot": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "DylanOrange/EventPilot",
+      "stars": 2,
+      "url": "https://github.com/DylanOrange/EventPilot"
+    },
     "Dz298/AdaptiveQuadBench": {
       "archived": false,
       "checked": "2026-12-21",
@@ -15514,7 +17062,7 @@
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "Farama-Foundation/Gymnasium",
-      "stars": 12934,
+      "stars": 12935,
       "url": "https://github.com/Farama-Foundation/Gymnasium"
     },
     "Farama-Foundation/Metaworld": {
@@ -15531,12 +17079,26 @@
       "stars": 4,
       "url": "https://github.com/Fouad-Bahrpeyma/AssemblyGrid_v1"
     },
+    "FudanCVL/RoboEscape": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "FudanCVL/RoboEscape",
+      "stars": 33,
+      "url": "https://github.com/FudanCVL/RoboEscape"
+    },
     "GT-RIPL/robo-vln": {
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "GT-RIPL/robo-vln",
       "stars": 90,
       "url": "https://github.com/GT-RIPL/robo-vln"
+    },
+    "GWM-Drive-Research/GWMDriveVLA": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "GWM-Drive-Research/GWMDriveVLA",
+      "stars": 4,
+      "url": "https://github.com/GWM-Drive-Research/GWMDriveVLA"
     },
     "GalaxyGeneralRobotics/HumanTracker": {
       "archived": false,
@@ -15572,6 +17134,13 @@
       "full_name": "H-EmbodVis/DOMINO",
       "stars": 261,
       "url": "https://github.com/H-EmbodVis/DOMINO"
+    },
+    "H-EmbodVis/DriveMirror": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "H-EmbodVis/DriveMirror",
+      "stars": 62,
+      "url": "https://github.com/H-EmbodVis/DriveMirror"
     },
     "HanZhi306/EmbodiedSkill-Bench": {
       "archived": false,
@@ -15629,6 +17198,13 @@
       "stars": 21,
       "url": "https://github.com/HorizonRobotics/RoboOrchardSim"
     },
+    "HuayuGu/ERIBench": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "HuayuGu/ERIBench",
+      "stars": 1,
+      "url": "https://github.com/HuayuGu/ERIBench"
+    },
     "Human-CLAW/HumanCLAW": {
       "archived": false,
       "checked": "2026-12-21",
@@ -15656,6 +17232,20 @@
       "full_name": "IAIE-PhysicalAI/LIBERO-Industry",
       "stars": 8,
       "url": "https://github.com/IAIE-PhysicalAI/LIBERO-Industry"
+    },
+    "ICLWorld/ICLWorld": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "ICLWorld/ICLWorld",
+      "stars": 17,
+      "url": "https://github.com/ICLWorld/ICLWorld"
+    },
+    "IRMVLab/fetchbench-protocol": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "IRMVLab/fetchbench-protocol",
+      "stars": 2,
+      "url": "https://github.com/IRMVLab/fetchbench-protocol"
     },
     "Improbable-AI/embodied-red-teaming": {
       "archived": false,
@@ -15790,6 +17380,13 @@
       "stars": 135,
       "url": "https://github.com/KevinyWu/hug"
     },
+    "KolaKivy/HIVE-Bench": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "KolaKivy/HIVE-Bench",
+      "stars": 15,
+      "url": "https://github.com/KolaKivy/HIVE-Bench"
+    },
     "KumarRobotics/kr_mp_design": {
       "archived": false,
       "checked": "2026-12-21",
@@ -15833,6 +17430,20 @@
       "stars": 2636,
       "url": "https://github.com/Lifelong-Robot-Learning/LIBERO"
     },
+    "Linqi-Han/ForceLab": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "Linqi-Han/ForceLab",
+      "stars": 1,
+      "url": "https://github.com/Linqi-Han/ForceLab"
+    },
+    "Linzeyin/RoboClutter": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "Linzeyin/RoboClutter",
+      "stars": 1,
+      "url": "https://github.com/Linzeyin/RoboClutter"
+    },
     "LogSSim/TERM-Bench": {
       "archived": false,
       "checked": "2026-12-21",
@@ -15851,7 +17462,7 @@
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "MINT-SJTU/RoboScope-Kit",
-      "stars": 115,
+      "stars": 117,
       "url": "https://github.com/MINT-SJTU/RoboScope-Kit"
     },
     "MSR3D/MSR3D": {
@@ -15868,12 +17479,26 @@
       "stars": 0,
       "url": "https://github.com/MUSON-dataset/MUSON"
     },
+    "MYMY-young/DemoShift-Bench": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "MYMY-young/DemoShift-Bench",
+      "stars": 8,
+      "url": "https://github.com/MYMY-young/DemoShift-Bench"
+    },
     "MandiZhao/robot-collab": {
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "MandiZhao/robot-collab",
       "stars": 267,
       "url": "https://github.com/MandiZhao/robot-collab"
+    },
+    "MassLab-SII/WorldAAKit": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "MassLab-SII/WorldAAKit",
+      "stars": 466,
+      "url": "https://github.com/MassLab-SII/WorldAAKit"
     },
     "Michael-Beukman/RobocupGym": {
       "archived": false,
@@ -15895,6 +17520,13 @@
       "full_name": "MinneFeng/Plan-Bench",
       "stars": 0,
       "url": "https://github.com/MinneFeng/Plan-Bench"
+    },
+    "MirroS-Lab/EmbodiVerse": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "MirroS-Lab/EmbodiVerse",
+      "stars": 443,
+      "url": "https://github.com/MirroS-Lab/EmbodiVerse"
     },
     "MoMaKitchen/MoMaKitchen": {
       "archived": false,
@@ -15935,7 +17567,7 @@
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "NVlabs/RoboLab",
-      "stars": 687,
+      "stars": 688,
       "url": "https://github.com/NVlabs/RoboLab"
     },
     "NVlabs/RoboSpatial": {
@@ -15998,6 +17630,13 @@
       "stars": 158,
       "url": "https://github.com/OceanGPT/OceanGym"
     },
+    "OpenEnvision/WorldAtlas": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "OpenEnvision/WorldAtlas",
+      "stars": 180,
+      "url": "https://github.com/OpenEnvision/WorldAtlas"
+    },
     "OpenEnvision/WorldFoundry": {
       "archived": false,
       "checked": "2026-12-21",
@@ -16023,7 +17662,7 @@
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "Sage-PhysicalAI/InternUtopia",
-      "stars": 1314,
+      "stars": 1315,
       "url": "https://github.com/Sage-PhysicalAI/InternUtopia"
     },
     "OpenRobotLab/GenManip": {
@@ -16156,11 +17795,18 @@
       "stars": 4,
       "url": "https://github.com/RoboColosseum/robocolosseum-client"
     },
+    "RoboDIY-Exam/RoboDIY-Exam": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "RoboDIY-Exam/RoboDIY-Exam",
+      "stars": 0,
+      "url": "https://github.com/RoboDIY-Exam/RoboDIY-Exam"
+    },
     "RoboDojo-Benchmark/RoboDojo": {
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "RoboDojo-Benchmark/RoboDojo",
-      "stars": 1027,
+      "stars": 1028,
       "url": "https://github.com/RoboDojo-Benchmark/RoboDojo"
     },
     "RoboMME/robomme_benchmark": {
@@ -16212,6 +17858,13 @@
       "stars": 31,
       "url": "https://github.com/SCAI-JHU/SimWorld-Robotics"
     },
+    "SHAILAB-IPEC/EZCAM": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "SHAILAB-IPEC/EZCAM",
+      "stars": 192,
+      "url": "https://github.com/SHAILAB-IPEC/EZCAM"
+    },
     "SHAILAB-IPEC/OpenFly-Platform": {
       "archived": false,
       "checked": "2026-12-21",
@@ -16232,6 +17885,13 @@
       "full_name": "SHWplus/DAT_Benchmark",
       "stars": 33,
       "url": "https://github.com/SHWplus/DAT_Benchmark"
+    },
+    "SII-ESILab/RAC-Nav": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "SII-ESILab/RAC-Nav",
+      "stars": 10,
+      "url": "https://github.com/SII-ESILab/RAC-Nav"
     },
     "SNU-PI/HumanoidToolBench": {
       "archived": false,
@@ -16387,12 +18047,26 @@
       "stars": 235,
       "url": "https://github.com/TriWorldBench/TriWorldBench"
     },
+    "TrustAIRLab/LBJ-Bench": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "TrustAIRLab/LBJ-Bench",
+      "stars": 1,
+      "url": "https://github.com/TrustAIRLab/LBJ-Bench"
+    },
     "TsinghuaC3I/HandsOn": {
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "TsinghuaC3I/HandsOn",
       "stars": 109,
       "url": "https://github.com/TsinghuaC3I/HandsOn"
+    },
+    "Tulirous/ARC-AGI-3D": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "Tulirous/ARC-AGI-3D",
+      "stars": 10,
+      "url": "https://github.com/Tulirous/ARC-AGI-3D"
     },
     "UCSB-NLP-Chang/WorldAuditBench": {
       "archived": false,
@@ -16428,6 +18102,13 @@
       "full_name": "physical-superintelligence-lab/PhysBench",
       "stars": 95,
       "url": "https://github.com/physical-superintelligence-lab/PhysBench"
+    },
+    "UTSA-VIRLab/EgoShift": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "UTSA-VIRLab/EgoShift",
+      "stars": 0,
+      "url": "https://github.com/UTSA-VIRLab/EgoShift"
     },
     "UWMILab/LCVN": {
       "archived": false,
@@ -16470,6 +18151,20 @@
       "full_name": "VIRL-Platform/VIRL",
       "stars": 368,
       "url": "https://github.com/VIRL-Platform/VIRL"
+    },
+    "VITA-Group/VeriWorld": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "VITA-Group/VeriWorld",
+      "stars": 5,
+      "url": "https://github.com/VITA-Group/VeriWorld"
+    },
+    "Vedant2604/so101-cost-aware-scheduler": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "Vedant2604/so101-cost-aware-scheduler",
+      "stars": 3,
+      "url": "https://github.com/Vedant2604/so101-cost-aware-scheduler"
     },
     "Viraj-Joshi/MTBench": {
       "archived": false,
@@ -16526,6 +18221,13 @@
       "full_name": "YUEVII/RoboStressBench",
       "stars": 7,
       "url": "https://github.com/YUEVII/RoboStressBench"
+    },
+    "Yang2581/dynlimit": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "Yang2581/dynlimit",
+      "stars": 1,
+      "url": "https://github.com/Yang2581/dynlimit"
     },
     "Yomier/AGOS-Bench": {
       "archived": false,
@@ -16611,6 +18313,10 @@
       "stars": 371,
       "url": "https://github.com/adaptive-intelligent-robotics/QDax"
     },
+    "agentfrontier-ai/LiveWorldBench": {
+      "checked": "2026-12-21",
+      "missing": true
+    },
     "ai4ce/INT-ACT": {
       "archived": false,
       "checked": "2026-12-21",
@@ -16643,7 +18349,7 @@
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "alexa/teach",
-      "stars": 146,
+      "stars": 145,
       "url": "https://github.com/alexa/teach"
     },
     "alfworld/alfworld": {
@@ -16727,6 +18433,13 @@
       "stars": 373,
       "url": "https://github.com/amap-cvlab/ABot-PhysWorld"
     },
+    "apple-aiml-research/ml-flint": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "apple-aiml-research/ml-flint",
+      "stars": 4,
+      "url": "https://github.com/apple-aiml-research/ml-flint"
+    },
     "arayabrain/m4bench": {
       "archived": false,
       "checked": "2026-12-21",
@@ -16768,6 +18481,13 @@
       "full_name": "assistive-autonomy/assistax",
       "stars": 29,
       "url": "https://github.com/assistive-autonomy/assistax"
+    },
+    "bijiaxihh/Toy-Challenge": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "bijiaxihh/Toy-Challenge",
+      "stars": 22,
+      "url": "https://github.com/bijiaxihh/Toy-Challenge"
     },
     "bimanibench/BiManiBench": {
       "archived": false,
@@ -16829,7 +18549,7 @@
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "changxuanfan/RoboTeam",
-      "stars": 257,
+      "stars": 260,
       "url": "https://github.com/changxuanfan/RoboTeam"
     },
     "chernyadev/bigym": {
@@ -16867,6 +18587,13 @@
       "stars": 11,
       "url": "https://github.com/codestrongestx/vla-lag-bench"
     },
+    "continualdrive/benchmark": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "continualdrive/benchmark",
+      "stars": 2,
+      "url": "https://github.com/continualdrive/benchmark"
+    },
     "crystalccy1/MemoryBeforeGoal": {
       "archived": false,
       "checked": "2026-12-21",
@@ -16880,6 +18607,13 @@
       "full_name": "ctyeong/DAVIS-Ag",
       "stars": 10,
       "url": "https://github.com/ctyeong/DAVIS-Ag"
+    },
+    "cxcscmu/AgentRoboCritic": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "cxcscmu/AgentRoboCritic",
+      "stars": 9,
+      "url": "https://github.com/cxcscmu/AgentRoboCritic"
     },
     "cyjdlhy/TeleOpBench": {
       "archived": false,
@@ -16906,7 +18640,7 @@
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "google-deepmind/dm_control",
-      "stars": 4758,
+      "stars": 4759,
       "url": "https://github.com/google-deepmind/dm_control"
     },
     "deepmind/pushworld": {
@@ -16941,7 +18675,7 @@
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "droid-dataset/droid",
-      "stars": 479,
+      "stars": 478,
       "url": "https://github.com/droid-dataset/droid"
     },
     "ds199895/dualthor": {
@@ -16971,6 +18705,13 @@
       "full_name": "ego2act/ego2act",
       "stars": 9,
       "url": "https://github.com/ego2act/ego2act"
+    },
+    "emb-ai/FairACT": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "emb-ai/FairACT",
+      "stars": 10,
+      "url": "https://github.com/emb-ai/FairACT"
     },
     "embodied-agent-arena/embodied-agent-arena": {
       "archived": false,
@@ -17011,7 +18752,7 @@
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "facebookresearch/habitat-lab",
-      "stars": 3213,
+      "stars": 3212,
       "url": "https://github.com/facebookresearch/habitat-lab"
     },
     "facebookresearch/habitat-matterport3d-dataset": {
@@ -17077,12 +18818,26 @@
       "stars": 20,
       "url": "https://github.com/fengtt42/U2UData-2"
     },
+    "fflahm/Sensorimotor-Agency-Matching": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "fflahm/Sensorimotor-Agency-Matching",
+      "stars": 1,
+      "url": "https://github.com/fflahm/Sensorimotor-Agency-Matching"
+    },
     "flyingView/AstroMemBench-v1": {
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "flyingView/AstroMemBench-v1",
       "stars": 1,
       "url": "https://github.com/flyingView/AstroMemBench-v1"
+    },
+    "freddefokue/vase-test": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "freddefokue/vase-test",
+      "stars": 0,
+      "url": "https://github.com/freddefokue/vase-test"
     },
     "galilai-group/AnyGoal": {
       "archived": false,
@@ -17098,11 +18853,18 @@
       "stars": 299,
       "url": "https://github.com/gen-robot/RL4VLA"
     },
+    "ghadinehme/RoboBuilder": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "ghadinehme/RoboBuilder",
+      "stars": 17,
+      "url": "https://github.com/ghadinehme/RoboBuilder"
+    },
     "google-deepmind/dm_control": {
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "google-deepmind/dm_control",
-      "stars": 4758,
+      "stars": 4759,
       "url": "https://github.com/google-deepmind/dm_control"
     },
     "google-deepmind/dmc_vision_benchmark": {
@@ -17137,7 +18899,7 @@
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "google-research/google-research",
-      "stars": 39853,
+      "stars": 39857,
       "url": "https://github.com/google-research/google-research"
     },
     "google-research/language-table": {
@@ -17223,6 +18985,13 @@
       "full_name": "hebero-rl/Hebero",
       "stars": 9,
       "url": "https://github.com/hebero-rl/Hebero"
+    },
+    "hhjj233/DriveOddsBench": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "hhjj233/DriveOddsBench",
+      "stars": 23,
+      "url": "https://github.com/hhjj233/DriveOddsBench"
     },
     "hnu-vis/DPGP": {
       "archived": false,
@@ -17312,7 +19081,7 @@
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "isaac-sim/IsaacLab",
-      "stars": 8922,
+      "stars": 8924,
       "url": "https://github.com/isaac-sim/IsaacLab"
     },
     "jacobkrantz/VLN-CE": {
@@ -17365,7 +19134,7 @@
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "mindcraft-bots/mindcraft",
-      "stars": 6126,
+      "stars": 6129,
       "url": "https://github.com/mindcraft-bots/mindcraft"
     },
     "krzentner/language-world": {
@@ -17526,6 +19295,13 @@
       "stars": 30,
       "url": "https://github.com/meituan-longcat/MineExplorer"
     },
+    "meituan-longcat/WBench-Long": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "meituan-longcat/WBench-Long",
+      "stars": 2,
+      "url": "https://github.com/meituan-longcat/WBench-Long"
+    },
     "mengfeidu/embspatial-bench": {
       "archived": false,
       "checked": "2026-12-21",
@@ -17666,6 +19442,13 @@
       "stars": 723,
       "url": "https://github.com/peteanderson80/Matterport3DSimulator"
     },
+    "peterso/ieee-humanoids-2026-loco-manipulation-challenge": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "peterso/ieee-humanoids-2026-loco-manipulation-challenge",
+      "stars": 5,
+      "url": "https://github.com/peterso/ieee-humanoids-2026-loco-manipulation-challenge"
+    },
     "pkunlp-icler/PCA-EVAL": {
       "archived": false,
       "checked": "2026-12-21",
@@ -17729,6 +19512,13 @@
       "stars": 773,
       "url": "https://github.com/qgallouedec/panda-gym"
     },
+    "r1234chen/PuzzleMixEscape": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "r1234chen/PuzzleMixEscape",
+      "stars": 7,
+      "url": "https://github.com/r1234chen/PuzzleMixEscape"
+    },
     "rail-berkeley/bridge_data_v2": {
       "archived": false,
       "checked": "2026-12-21",
@@ -17791,6 +19581,13 @@
       "full_name": "robocasa/robocasa",
       "stars": 1924,
       "url": "https://github.com/robocasa/robocasa"
+    },
+    "roboquiz/roboquiz": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "roboquiz/roboquiz",
+      "stars": 477,
+      "url": "https://github.com/roboquiz/roboquiz"
     },
     "robot-colosseum/robot-colosseum": {
       "archived": false,
@@ -17890,6 +19687,13 @@
       "stars": 69,
       "url": "https://github.com/showlab/ForceHarness"
     },
+    "showlab/RUIBench": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "showlab/RUIBench",
+      "stars": 23,
+      "url": "https://github.com/showlab/RUIBench"
+    },
     "silence143/EMMOE": {
       "archived": false,
       "checked": "2026-12-21",
@@ -17988,6 +19792,13 @@
       "stars": 514,
       "url": "https://github.com/sylvestf/LIBERO-plus"
     },
+    "tapeo-ai/robot-daily-exam": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "tapeo-ai/robot-daily-exam",
+      "stars": 11,
+      "url": "https://github.com/tapeo-ai/robot-daily-exam"
+    },
     "tau-intelligence/MuJoCo-drones-gym": {
       "archived": false,
       "checked": "2026-12-21",
@@ -18043,6 +19854,13 @@
       "full_name": "ucsdarclab/dVRL",
       "stars": 58,
       "url": "https://github.com/ucsdarclab/dVRL"
+    },
+    "umass-aisec/Huddle": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "umass-aisec/Huddle",
+      "stars": 0,
+      "url": "https://github.com/umass-aisec/Huddle"
     },
     "umass-foundation-model/hazard": {
       "archived": false,
@@ -18149,12 +19967,26 @@
       "stars": 2,
       "url": "https://github.com/wlqcode/CoMaTrack-Bench"
     },
+    "worv-ai/COOK-E": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "worv-ai/COOK-E",
+      "stars": 21,
+      "url": "https://github.com/worv-ai/COOK-E"
+    },
     "worv-ai/CostNav": {
       "archived": false,
       "checked": "2026-12-21",
       "full_name": "worv-ai/CostNav",
       "stars": 30,
       "url": "https://github.com/worv-ai/CostNav"
+    },
+    "worv-ai/collaparte": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "worv-ai/collaparte",
+      "stars": 5,
+      "url": "https://github.com/worv-ai/collaparte"
     },
     "wow-world-model/wow-world-model": {
       "archived": false,
@@ -18261,6 +20093,20 @@
       "stars": 0,
       "url": "https://github.com/xzw-ustc/mc-bench-open-source"
     },
+    "yagmurtrkmn/WM-Trust": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "yagmurtrkmn/WM-Trust",
+      "stars": 0,
+      "url": "https://github.com/yagmurtrkmn/WM-Trust"
+    },
+    "yanglei18/RoboTouch": {
+      "archived": false,
+      "checked": "2026-12-21",
+      "full_name": "yanglei18/RoboTouch",
+      "stars": 1,
+      "url": "https://github.com/yanglei18/RoboTouch"
+    },
     "yqi19/BEAR-official": {
       "archived": false,
       "checked": "2026-12-21",
@@ -18346,5 +20192,5 @@
       "url": "https://github.com/VisionXLab/RSLiveBench-UAV"
     }
   },
-  "updated_at": "2026-12-21 11:40 UTC"
+  "updated_at": "2026-12-21 15:02 UTC"
 }
