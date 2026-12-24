@@ -7,7 +7,7 @@
 **Last updated: 2026-11** · Entries marked 🆕 appeared in 2026 · 🔥 = widely used / de-facto standard · `Sim` / `Real` / `Real2Sim` / `QA` = evaluation modality
 
 > [!NOTE]
-> **Citations** (from [Semantic Scholar](https://www.semanticscholar.org/), falling back to [OpenAlex](https://openalex.org/)) are refreshed **daily** by a [GitHub Action](.github/workflows/update-metrics.yml) · last refresh: **2026-12-23 11:28 UTC**.
+> **Citations** (from [Semantic Scholar](https://www.semanticscholar.org/), falling back to [OpenAlex](https://openalex.org/)) are refreshed **daily** by a [GitHub Action](.github/workflows/update-metrics.yml) · last refresh: **2026-12-24 11:40 UTC**.
 > **GitHub ⭐** badges are rendered live by [shields.io](https://shields.io/) on every page view.
 > Repos not listed by hand are auto-discovered from the paper's Hugging Face / arXiv page. `arXiv search` links mark papers whose arXiv ID has not been verified yet.
 > **Code** and **Data** link to what the authors have released. *Data* means what the benchmark tests on: tasks, scenes, questions or demonstrations. *Tasks in code*: code found, but no separate data files. *Same-name dataset (unverified)*: a Hugging Face dataset with the same name, uploader not checked. *Announced*: the paper says it is or will be released, with no link found. *Not found* does not mean closed. Links were matched by script and only a sample was checked by hand. So far, of 1,796 rows checked by 2026-11-25, 871 have code, 777 have data or test files, 705 have both, and nothing was found for 548.
@@ -82,26 +82,26 @@ Auto-generated top 20 (each benchmark / repo counted once).
 
 | # | Most cited | Citations | Most starred | Stars |
 |---|---|---|---|---|
-| 1 | LIBERO | [3,168](https://openalex.org/W7133220882) | [Distracting Control Suite](https://github.com/google-research/google-research) | 39,882 |
-| 2 | Habitat | [2,738](https://openalex.org/W2929928372) | [MuJoCo / MuJoCo Playground](https://github.com/google-deepmind/mujoco) | 19,201 |
-| 3 | Room-to-Room (R2R) | [2,479](https://openalex.org/W2770387316) | [Gymnasium MuJoCo](https://github.com/Farama-Foundation/Gymnasium) | 12,938 |
-| 4 | D4RL — Franka Kitchen | [2,163](https://openalex.org/W3016525976) | [NVIDIA Isaac Sim / Isaac Lab](https://github.com/isaac-sim/IsaacLab) | 8,940 |
-| 5 | Meta-World | [2,054](https://openalex.org/W2981344907) | [DeepMind Control Suite](https://github.com/google-deepmind/dm_control) | 4,763 |
-| 6 | rllab | [2,034](https://openalex.org/W6998967213) | [Habitat-Sim / Habitat-Lab](https://github.com/facebookresearch/habitat-sim) | 3,847 |
-| 7 | DeepMind Control Suite | [1,948](https://openalex.org/W2781585732) | [Habitat 2.0 — Home Assistant Benchmark](https://github.com/facebookresearch/habitat-lab) | 3,211 |
-| 8 | DROID | [1,930](https://openalex.org/W4402354047) | [RoboTwin](https://github.com/RoboTwin-Platform/RoboTwin) | 3,145 |
-| 9 | ALFWorld | [1,803](https://openalex.org/W3126325318) | [robosuite](https://github.com/ARISE-Initiative/robosuite) | 2,766 |
-| 10 | ALFRED | [1,529](https://openalex.org/W2993086250) | [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO) | 2,640 |
-| 11 | RLBench | [1,450](https://openalex.org/W3007769740) | [Open X-Embodiment](https://github.com/google-deepmind/open_x_embodiment) | 2,123 |
-| 12 | Open X-Embodiment | [1,442](https://openalex.org/W4387764390) | [RoboCasa](https://github.com/robocasa/robocasa) | 1,929 |
-| 13 | RoboMimic | [1,348](https://openalex.org/W3187722890) | [Meta-World](https://github.com/Farama-Foundation/Metaworld) | 1,918 |
-| 14 | Embodied Navigation Evaluation (SPL) | [1,332](https://openalex.org/W2884565639) | [GenieSim 3.0](https://github.com/AgibotTech/genie_sim) | 1,913 |
-| 15 | WorldSimBench | [1,327](https://www.semanticscholar.org/paper/bc2ddba47a9d6b378abd8a8584849f3e4c410f24) | [RoboVerse](https://github.com/RoboVerseOrg/RoboVerse) | 1,894 |
-| 16 | BridgeData V2 | [1,224](https://openalex.org/W4386185624) | [AI2-THOR / ProcTHOR](https://github.com/allenai/ai2thor) | 1,847 |
-| 17 | Gibson | [1,190](https://openalex.org/W2953127211) | [RLBench](https://github.com/stepjam/RLBench) | 1,845 |
-| 18 | CALVIN | [1,148](https://openalex.org/W4226073959) | [BEHAVIOR-1K](https://github.com/StanfordVL/BEHAVIOR-1K) | 1,839 |
-| 19 | RoboTwin 2.0 | [1,145](https://www.semanticscholar.org/paper/1002f84d1b487e49d3bc2d353dfb77e1495d3c58) | [D4RL — Franka Kitchen](https://github.com/Farama-Foundation/D4RL) | 1,712 |
-| 20 | VSI-Bench | [1,108](https://www.semanticscholar.org/paper/376461a2c049f6fa51a4303853fdc672e4d07a0d) | [RoboMimic](https://github.com/ARISE-Initiative/robomimic) | 1,630 |
+| 1 | LIBERO | [3,074](https://www.semanticscholar.org/paper/98cfd7b1b29453c4e82536f5afdc6ddc58bbb1b3) | [Distracting Control Suite](https://github.com/google-research/google-research) | 39,899 |
+| 2 | Habitat | [2,477](https://www.semanticscholar.org/paper/b4a35e548de27b6924e5f2ee41d37238a5c4a1d5) | [MuJoCo / MuJoCo Playground](https://github.com/google-deepmind/mujoco) | 19,226 |
+| 3 | Room-to-Room (R2R) | [2,286](https://www.semanticscholar.org/paper/c37c23b12e00168833eccff8025a830ce27c5abc) | [Gymnasium MuJoCo](https://github.com/Farama-Foundation/Gymnasium) | 12,944 |
+| 4 | D4RL — Franka Kitchen | [2,110](https://www.semanticscholar.org/paper/cd4db2d18d96fc1380f6cf379ead49c5492d8d50) | [NVIDIA Isaac Sim / Isaac Lab](https://github.com/isaac-sim/IsaacLab) | 8,953 |
+| 5 | Meta-World | [2,080](https://www.semanticscholar.org/paper/0bc855f84668b35cb65618d996d09f6e434d28c9) | [DeepMind Control Suite](https://github.com/google-deepmind/dm_control) | 4,766 |
+| 6 | rllab | [1,888](https://www.semanticscholar.org/paper/1464776f20e2bccb6182f183b5ff2e15b0ae5e56) | [Habitat-Sim / Habitat-Lab](https://github.com/facebookresearch/habitat-sim) | 3,846 |
+| 7 | ALFWorld | [1,731](https://www.semanticscholar.org/paper/398a0625e8707a0b41ac58eaec51e8feb87dd7cb) | [Habitat 2.0 — Home Assistant Benchmark](https://github.com/facebookresearch/habitat-lab) | 3,212 |
+| 8 | DROID | [1,689](https://www.semanticscholar.org/paper/ee5070fe52fd17da9a89d3f342fb07cc9ae51afe) | [RoboTwin](https://github.com/RoboTwin-Platform/RoboTwin) | 3,148 |
+| 9 | DeepMind Control Suite | [1,668](https://www.semanticscholar.org/paper/a9a3ed69c94a3e1c08ef1f833d9199f57736238b) | [robosuite](https://github.com/ARISE-Initiative/robosuite) | 2,769 |
+| 10 | Open X-Embodiment | [1,377](https://www.semanticscholar.org/paper/ef7d31137ef06c5be8c2824ecc5af6ce3358cc8f) | [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO) | 2,643 |
+| 11 | ALFRED | [1,367](https://www.semanticscholar.org/paper/f4cf4246f3882aa6337e9c05d5675a3b8463a32e) | [Open X-Embodiment](https://github.com/google-deepmind/open_x_embodiment) | 2,123 |
+| 12 | RLBench | [1,361](https://www.semanticscholar.org/paper/a2fdfda785b3a2a0178d174daa515377c531f222) | [RoboCasa](https://github.com/robocasa/robocasa) | 1,930 |
+| 13 | RoboMimic | [1,353](https://www.semanticscholar.org/paper/3032844d6ac6882ccb03e7a2c22a0026b210ac05) | [GenieSim 3.0](https://github.com/AgibotTech/genie_sim) | 1,928 |
+| 14 | WorldSimBench | [1,328](https://www.semanticscholar.org/paper/bc2ddba47a9d6b378abd8a8584849f3e4c410f24) | [Meta-World](https://github.com/Farama-Foundation/Metaworld) | 1,918 |
+| 15 | Embodied Navigation Evaluation (SPL) | [1,252](https://www.semanticscholar.org/paper/6654ba1d3e61cdf5f4decc7464436046cf602ed1) | [RoboVerse](https://github.com/RoboVerseOrg/RoboVerse) | 1,895 |
+| 16 | RoboTwin 2.0 | [1,161](https://www.semanticscholar.org/paper/1002f84d1b487e49d3bc2d353dfb77e1495d3c58) | [AI2-THOR / ProcTHOR](https://github.com/allenai/ai2thor) | 1,850 |
+| 17 | BridgeData V2 | [1,141](https://www.semanticscholar.org/paper/6a375be82efc01ec4ed73334655935a56ba82d38) | [RLBench](https://github.com/stepjam/RLBench) | 1,845 |
+| 18 | VSI-Bench | [1,112](https://www.semanticscholar.org/paper/376461a2c049f6fa51a4303853fdc672e4d07a0d) | [BEHAVIOR-1K](https://github.com/StanfordVL/BEHAVIOR-1K) | 1,839 |
+| 19 | Gibson | [1,105](https://www.semanticscholar.org/paper/e89a4fe6e8286eccedd702216153f0f248adb151) | [D4RL — Franka Kitchen](https://github.com/Farama-Foundation/D4RL) | 1,712 |
+| 20 | CALVIN | [1,094](https://www.semanticscholar.org/paper/4be02694125b71876552900a53c85c47a2a83614) | [RoboMimic](https://github.com/ARISE-Initiative/robomimic) | 1,631 |
 
 ---
 
@@ -135,13 +135,13 @@ Not benchmarks per se, but most benchmarks above are built on them.
 | Platform | Notes | Paper | Citations | GitHub ⭐ |
 |---|---|---|---|---|
 | MuJoCo / MuJoCo Playground | Physics engine behind Meta-World, robosuite, DMC, HumanoidBench | [GitHub](https://github.com/google-deepmind/mujoco) | — | [![stars](https://img.shields.io/github/stars/google-deepmind/mujoco?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/google-deepmind/mujoco) |
-| SAPIEN / ManiSkill3 | GPU-parallel sim + rendering | [arXiv:2410.00425](https://arxiv.org/abs/2410.00425) | [477](https://www.semanticscholar.org/paper/6116f4ce4ec1b3cda988e7b289eda6daea75f479) | [![stars](https://img.shields.io/github/stars/mani-skill/ManiSkill?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/mani-skill/ManiSkill) |
+| SAPIEN / ManiSkill3 | GPU-parallel sim + rendering | [arXiv:2410.00425](https://arxiv.org/abs/2410.00425) | [480](https://www.semanticscholar.org/paper/6116f4ce4ec1b3cda988e7b289eda6daea75f479) | [![stars](https://img.shields.io/github/stars/mani-skill/ManiSkill?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/mani-skill/ManiSkill) |
 | NVIDIA Isaac Sim / Isaac Lab | RTX rendering, used by ARNOLD, VLNVerse, RobOmni | [GitHub](https://github.com/isaac-sim/IsaacLab) | — | [![stars](https://img.shields.io/github/stars/isaac-sim/IsaacLab?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/isaac-sim/IsaacLab) |
-| AI2-THOR / ProcTHOR | Interactive houses (ALFRED, TEACh) | [arXiv:2206.06994](https://arxiv.org/abs/2206.06994) | [781](https://openalex.org/W7133197571) | [![stars](https://img.shields.io/github/stars/allenai/ai2thor?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/allenai/ai2thor) |
-| Habitat-Sim / Habitat-Lab | Navigation & rearrangement | [arXiv:1904.01201](https://arxiv.org/abs/1904.01201) | [2,738](https://openalex.org/W2929928372) | [![stars](https://img.shields.io/github/stars/facebookresearch/habitat-sim?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/facebookresearch/habitat-sim) |
-| iGibson / OmniGibson | BEHAVIOR series | [arXiv:2403.09227](https://arxiv.org/abs/2403.09227) | [488](https://openalex.org/W4392872989) | [![stars](https://img.shields.io/github/stars/StanfordVL/BEHAVIOR-1K?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/StanfordVL/BEHAVIOR-1K) |
+| AI2-THOR / ProcTHOR | Interactive houses (ALFRED, TEACh) | [arXiv:2206.06994](https://arxiv.org/abs/2206.06994) | [724](https://www.semanticscholar.org/paper/d7bca917b753b996074203cc77ba45935b7c62d7) | [![stars](https://img.shields.io/github/stars/allenai/ai2thor?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/allenai/ai2thor) |
+| Habitat-Sim / Habitat-Lab | Navigation & rearrangement | [arXiv:1904.01201](https://arxiv.org/abs/1904.01201) | [2,477](https://www.semanticscholar.org/paper/b4a35e548de27b6924e5f2ee41d37238a5c4a1d5) | [![stars](https://img.shields.io/github/stars/facebookresearch/habitat-sim?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/facebookresearch/habitat-sim) |
+| iGibson / OmniGibson | BEHAVIOR series | [arXiv:2403.09227](https://arxiv.org/abs/2403.09227) | [271](https://www.semanticscholar.org/paper/66d7d369b00d4855455ce55dd7c9c1419da0c1d0) | [![stars](https://img.shields.io/github/stars/StanfordVL/BEHAVIOR-1K?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/StanfordVL/BEHAVIOR-1K) |
 | RoboVerse | Unified platform/dataset/benchmark across simulators | [arXiv:2504.18904](https://arxiv.org/abs/2504.18904) | [99](https://www.semanticscholar.org/paper/36b457f4a4cbdb4c74a2713e06ea9b5753122b41) | [![stars](https://img.shields.io/github/stars/RoboVerseOrg/RoboVerse?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/RoboVerseOrg/RoboVerse) |
-| GRUtopia / InternUtopia | City-scale embodied sim for general robots | [arXiv:2407.10943](https://arxiv.org/abs/2407.10943) | [119](https://openalex.org/W4400720180) | [![stars](https://img.shields.io/github/stars/Sage-PhysicalAI/InternUtopia?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/Sage-PhysicalAI/InternUtopia) |
+| GRUtopia / InternUtopia | City-scale embodied sim for general robots | [arXiv:2407.10943](https://arxiv.org/abs/2407.10943) | [101](https://www.semanticscholar.org/paper/b75f344d962b3b25b64c0c96a86244c4c3c6e490) | [![stars](https://img.shields.io/github/stars/Sage-PhysicalAI/InternUtopia?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/Sage-PhysicalAI/InternUtopia) |
 | Genesis | Generative, multi-physics simulator | [GitHub](https://github.com/Genesis-Embodied-AI/Genesis) | — | [![stars](https://img.shields.io/github/stars/Genesis-Embodied-AI/genesis-world?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/Genesis-Embodied-AI/genesis-world) |
 | **vla-eval** (Ai2 VLA Evaluation Harness) | One harness + leaderboard over 18 sim benchmarks (LIBERO, SimplerEnv, CALVIN, RoboTwin …) | [arXiv:2603.13966](https://arxiv.org/abs/2603.13966) | [23](https://www.semanticscholar.org/paper/cb522f52c35d3e97ef569366699e2c8ba51c394b) | [![stars](https://img.shields.io/github/stars/allenai/vla-evaluation-harness?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/allenai/vla-evaluation-harness) |
 | **Embodied Arena** (Shanghai AI Lab) | Unified platform + leaderboard: 3-level taxonomy, 7 capabilities, 25 dimensions | [arXiv:2509.15273](https://arxiv.org/abs/2509.15273) | [18](https://www.semanticscholar.org/paper/10301328e7ae30f4f57c5fa3516ea1969a29465e) | — |
@@ -160,9 +160,9 @@ Not benchmarks per se, but most benchmarks above are built on them.
 
 | Dataset | Notes | Paper | Citations | GitHub ⭐ |
 |---|---|---|---|---|
-| Open X-Embodiment | 1M+ trajectories, 22 embodiments; RT-X evaluation | [arXiv:2310.08864](https://arxiv.org/abs/2310.08864) | [1,442](https://openalex.org/W4387764390) | [![stars](https://img.shields.io/github/stars/google-deepmind/open_x_embodiment?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/google-deepmind/open_x_embodiment) |
-| BridgeData V2 | WidowX; basis of SIMPLER-WidowX & AutoEval | [arXiv:2308.12952](https://arxiv.org/abs/2308.12952) | [1,224](https://openalex.org/W4386185624) | [![stars](https://img.shields.io/github/stars/rail-berkeley/bridge_data_v2?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/rail-berkeley/bridge_data_v2) |
-| DROID | 76k Franka trajectories in the wild; basis of RoboArena & PolaRiS | [arXiv:2403.12945](https://arxiv.org/abs/2403.12945) | [1,930](https://openalex.org/W4402354047) | [![stars](https://img.shields.io/github/stars/droid-dataset/droid?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/droid-dataset/droid) |
+| Open X-Embodiment | 1M+ trajectories, 22 embodiments; RT-X evaluation | [arXiv:2310.08864](https://arxiv.org/abs/2310.08864) | [1,377](https://www.semanticscholar.org/paper/ef7d31137ef06c5be8c2824ecc5af6ce3358cc8f) | [![stars](https://img.shields.io/github/stars/google-deepmind/open_x_embodiment?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/google-deepmind/open_x_embodiment) |
+| BridgeData V2 | WidowX; basis of SIMPLER-WidowX & AutoEval | [arXiv:2308.12952](https://arxiv.org/abs/2308.12952) | [1,141](https://www.semanticscholar.org/paper/6a375be82efc01ec4ed73334655935a56ba82d38) | [![stars](https://img.shields.io/github/stars/rail-berkeley/bridge_data_v2?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/rail-berkeley/bridge_data_v2) |
+| DROID | 76k Franka trajectories in the wild; basis of RoboArena & PolaRiS | [arXiv:2403.12945](https://arxiv.org/abs/2403.12945) | [1,689](https://www.semanticscholar.org/paper/ee5070fe52fd17da9a89d3f342fb07cc9ae51afe) | [![stars](https://img.shields.io/github/stars/droid-dataset/droid?style=flat&label=%E2%AD%90&color=f5c518)](https://github.com/droid-dataset/droid) |
 | Deform360 / HapTile | 2026 visuotactile deformable / contact-rich datasets | — | — | — |
 
 ---
